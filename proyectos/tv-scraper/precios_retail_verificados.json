@@ -1,20 +1,10 @@
 {
-  "fecha_verificacion": "27 de noviembre de 2026, 07:46 PM",
-  "timestamp_iso": "2026-11-27T19:46:24.101268",
+  "fecha_verificacion": "28 de noviembre de 2026, 06:38 PM",
+  "timestamp_iso": "2026-11-28T18:38:38.874267",
   "tiendas": {
     "exito": {
       "43": null,
-      "50": {
-        "tienda": "Éxito",
-        "marca": "Samsung",
-        "pulgadas": "50\"",
-        "pulgadas_num": 50,
-        "tecnologia": "Mini LED, Full HD, Smart TV",
-        "precio_final": 1399900,
-        "precio_formateado": "$1.399.900",
-        "titulo": "Televisor SAMSUNG 50 pulgadas Mini LED Fhd Smart TV UN50M60HAKXZL",
-        "enlace": "https://www.exito.com/televisor-samsung-50-pulgadas-mini-led-uhd-4k-smart-tv-un50m60hakxzl-3263624/p"
-      },
+      "50": null,
       "55": null,
       "58": null,
       "60": null,
@@ -37,11 +27,11 @@
         "marca": "LG",
         "pulgadas": "50\"",
         "pulgadas_num": 50,
-        "tecnologia": "4K UHD, Smart TV",
-        "precio_final": 1399900,
-        "precio_formateado": "$1.399.900",
-        "titulo": "Televisor 50 pulgadas 4K Ultra HD 50ua731c0sb Smart TV",
-        "enlace": "https://www.falabella.com.co/falabella-co/product/155772412/televisor-lg-50-pulgadas-4k-ultra-hd-50ua731c0sb-smart-tv"
+        "tecnologia": "NanoCell, 4K UHD, Smart TV, webOS",
+        "precio_final": 1369900,
+        "precio_formateado": "$1.369.900",
+        "titulo": "Televisor 50\" Pulgadas NanoCell 4K UHD Smart TV WebOS con IA y Magic Remote 50NU85",
+        "enlace": "https://www.falabella.com.co/falabella-co/product/159786537/televisor-lg-50-pulgadas-nanocell-4k-uhd-smart-tv-webos-con-ia-y-magic-remote-50nu85"
       },
       "55": {
         "tienda": "Falabella",
@@ -59,11 +49,11 @@
         "marca": "LG",
         "pulgadas": "58\"",
         "pulgadas_num": 58,
-        "tecnologia": "NanoCell, 4K UHD, webOS",
-        "precio_final": 1599900,
-        "precio_formateado": "$1.599.900",
-        "titulo": "Televisor 58 pulgadas NANO 4K UHD webOs26 channels gratís 58NU850BPSD",
-        "enlace": "https://www.falabella.com.co/falabella-co/product/73669874/tv-58-uhd-lg-58nu850bpsd-awcq"
+        "tecnologia": "NanoCell, 4K UHD, Smart TV",
+        "precio_final": 1678000,
+        "precio_formateado": "$1.678.000",
+        "titulo": "Televisor 58 Pulgadas IA Nano UHD 4k Smart TV HDR10 Pro - AI Picture Pro - AI Sound Pro",
+        "enlace": "https://www.falabella.com.co/falabella-co/product/156318396/televisor-58-pulgadas-nano-uhd-4k-smart-tv-58nu850bpsd-awcq"
       },
       "60": null,
       "65": {
@@ -72,10 +62,10 @@
         "pulgadas": "65\"",
         "pulgadas_num": 65,
         "tecnologia": "Smart TV",
-        "precio_final": 1949900,
-        "precio_formateado": "$1.949.900",
-        "titulo": "Combo Televisor 65 pulgadas UN65U8500HKXZL + Barra de sonido HW-B400F",
-        "enlace": "https://www.falabella.com.co/falabella-co/product/159388565/combo-televisor-samsung-65-pulgadas-un65u8500hkxzl-barra-de-sonido-hw-b400f"
+        "precio_final": 1969900,
+        "precio_formateado": "$1.969.900",
+        "titulo": "Televisor 65 PULGADAS UN65U8500HKXZL",
+        "enlace": "https://www.falabella.com.co/falabella-co/product/156470001/televisor-samsung-65-pulgadas-un65u8500hkxzl"
       }
     },
     "jumbo": {
@@ -120,8 +110,8 @@
         "pulgadas": "65\"",
         "pulgadas_num": 65,
         "tecnologia": "LED, 4K UHD, Smart TV",
-        "precio_final": 2049900,
-        "precio_formateado": "$2.049.900",
+        "precio_final": 1999900,
+        "precio_formateado": "$1.999.900",
         "titulo": "Televisor Samsung 65'' Pulgadas LED UHD 4K Smart TV UN65U8000HKXZL Televisor Samsung 65'' LED UHD 4K Smart TV UN65U8000HKXZL",
         "enlace": "https://www.jumbocolombia.com/televisor-samsung-65-pulgadas-led-uhd-4k-smart-tv-un65u8000hkxzl-3749771/p"
       }
@@ -166,33 +156,23 @@
       "pulgadas": "50\"",
       "pulgadas_num": 50,
       "ganador": {
-        "tienda": "Éxito",
-        "precio": 1399900,
-        "precio_formateado": "$1.399.900",
-        "marca": "Samsung",
-        "enlace": "https://www.exito.com/televisor-samsung-50-pulgadas-mini-led-uhd-4k-smart-tv-un50m60hakxzl-3263624/p"
+        "tienda": "Falabella",
+        "precio": 1369900,
+        "precio_formateado": "$1.369.900",
+        "marca": "LG",
+        "enlace": "https://www.falabella.com.co/falabella-co/product/159786537/televisor-lg-50-pulgadas-nanocell-4k-uhd-smart-tv-webos-con-ia-y-magic-remote-50nu85"
       },
-      "exito": {
-        "tienda": "Éxito",
-        "marca": "Samsung",
-        "pulgadas": "50\"",
-        "pulgadas_num": 50,
-        "tecnologia": "Mini LED, Full HD, Smart TV",
-        "precio_final": 1399900,
-        "precio_formateado": "$1.399.900",
-        "titulo": "Televisor SAMSUNG 50 pulgadas Mini LED Fhd Smart TV UN50M60HAKXZL",
-        "enlace": "https://www.exito.com/televisor-samsung-50-pulgadas-mini-led-uhd-4k-smart-tv-un50m60hakxzl-3263624/p"
-      },
+      "exito": null,
       "falabella": {
         "tienda": "Falabella",
         "marca": "LG",
         "pulgadas": "50\"",
         "pulgadas_num": 50,
-        "tecnologia": "4K UHD, Smart TV",
-        "precio_final": 1399900,
-        "precio_formateado": "$1.399.900",
-        "titulo": "Televisor 50 pulgadas 4K Ultra HD 50ua731c0sb Smart TV",
-        "enlace": "https://www.falabella.com.co/falabella-co/product/155772412/televisor-lg-50-pulgadas-4k-ultra-hd-50ua731c0sb-smart-tv"
+        "tecnologia": "NanoCell, 4K UHD, Smart TV, webOS",
+        "precio_final": 1369900,
+        "precio_formateado": "$1.369.900",
+        "titulo": "Televisor 50\" Pulgadas NanoCell 4K UHD Smart TV WebOS con IA y Magic Remote 50NU85",
+        "enlace": "https://www.falabella.com.co/falabella-co/product/159786537/televisor-lg-50-pulgadas-nanocell-4k-uhd-smart-tv-webos-con-ia-y-magic-remote-50nu85"
       },
       "jumbo": {
         "tienda": "Jumbo",
@@ -245,10 +225,10 @@
       "pulgadas_num": 58,
       "ganador": {
         "tienda": "Falabella",
-        "precio": 1599900,
-        "precio_formateado": "$1.599.900",
+        "precio": 1678000,
+        "precio_formateado": "$1.678.000",
         "marca": "LG",
-        "enlace": "https://www.falabella.com.co/falabella-co/product/73669874/tv-58-uhd-lg-58nu850bpsd-awcq"
+        "enlace": "https://www.falabella.com.co/falabella-co/product/156318396/televisor-58-pulgadas-nano-uhd-4k-smart-tv-58nu850bpsd-awcq"
       },
       "exito": null,
       "falabella": {
@@ -256,11 +236,11 @@
         "marca": "LG",
         "pulgadas": "58\"",
         "pulgadas_num": 58,
-        "tecnologia": "NanoCell, 4K UHD, webOS",
-        "precio_final": 1599900,
-        "precio_formateado": "$1.599.900",
-        "titulo": "Televisor 58 pulgadas NANO 4K UHD webOs26 channels gratís 58NU850BPSD",
-        "enlace": "https://www.falabella.com.co/falabella-co/product/73669874/tv-58-uhd-lg-58nu850bpsd-awcq"
+        "tecnologia": "NanoCell, 4K UHD, Smart TV",
+        "precio_final": 1678000,
+        "precio_formateado": "$1.678.000",
+        "titulo": "Televisor 58 Pulgadas IA Nano UHD 4k Smart TV HDR10 Pro - AI Picture Pro - AI Sound Pro",
+        "enlace": "https://www.falabella.com.co/falabella-co/product/156318396/televisor-58-pulgadas-nano-uhd-4k-smart-tv-58nu850bpsd-awcq"
       },
       "jumbo": null
     },
@@ -283,10 +263,10 @@
       "pulgadas_num": 65,
       "ganador": {
         "tienda": "Falabella",
-        "precio": 1949900,
-        "precio_formateado": "$1.949.900",
+        "precio": 1969900,
+        "precio_formateado": "$1.969.900",
         "marca": "Samsung",
-        "enlace": "https://www.falabella.com.co/falabella-co/product/159388565/combo-televisor-samsung-65-pulgadas-un65u8500hkxzl-barra-de-sonido-hw-b400f"
+        "enlace": "https://www.falabella.com.co/falabella-co/product/156470001/televisor-samsung-65-pulgadas-un65u8500hkxzl"
       },
       "exito": null,
       "falabella": {
@@ -295,10 +275,10 @@
         "pulgadas": "65\"",
         "pulgadas_num": 65,
         "tecnologia": "Smart TV",
-        "precio_final": 1949900,
-        "precio_formateado": "$1.949.900",
-        "titulo": "Combo Televisor 65 pulgadas UN65U8500HKXZL + Barra de sonido HW-B400F",
-        "enlace": "https://www.falabella.com.co/falabella-co/product/159388565/combo-televisor-samsung-65-pulgadas-un65u8500hkxzl-barra-de-sonido-hw-b400f"
+        "precio_final": 1969900,
+        "precio_formateado": "$1.969.900",
+        "titulo": "Televisor 65 PULGADAS UN65U8500HKXZL",
+        "enlace": "https://www.falabella.com.co/falabella-co/product/156470001/televisor-samsung-65-pulgadas-un65u8500hkxzl"
       },
       "jumbo": {
         "tienda": "Jumbo",
@@ -306,8 +286,8 @@
         "pulgadas": "65\"",
         "pulgadas_num": 65,
         "tecnologia": "LED, 4K UHD, Smart TV",
-        "precio_final": 2049900,
-        "precio_formateado": "$2.049.900",
+        "precio_final": 1999900,
+        "precio_formateado": "$1.999.900",
         "titulo": "Televisor Samsung 65'' Pulgadas LED UHD 4K Smart TV UN65U8000HKXZL Televisor Samsung 65'' LED UHD 4K Smart TV UN65U8000HKXZL",
         "enlace": "https://www.jumbocolombia.com/televisor-samsung-65-pulgadas-led-uhd-4k-smart-tv-un65u8000hkxzl-3749771/p"
       }

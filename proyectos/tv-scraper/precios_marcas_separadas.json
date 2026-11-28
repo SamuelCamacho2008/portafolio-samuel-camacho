@@ -1,6 +1,6 @@
 {
-  "fecha_verificacion": "27 de noviembre de 2026, 07:49 PM",
-  "timestamp_iso": "2026-11-27T19:49:26.924692",
+  "fecha_verificacion": "28 de noviembre de 2026, 06:42 PM",
+  "timestamp_iso": "2026-11-28T18:42:07.532718",
   "marcas": {
     "Samsung": {
       "43": {
@@ -56,22 +56,22 @@
         "marca": "LG",
         "pulgadas": "43\"",
         "pulgadas_num": 43,
-        "tecnologia": "LED, Full HD, Smart TV",
-        "precio_final": 979900,
-        "precio_formateado": "$979.900",
-        "titulo": "Televisor 43\" LED Full HD Smart TV con IA 43LB6500PSB",
-        "enlace": "https://www.falabella.com.co/falabella-co/product/157940532/televisor-lg-43-led-full-hd-smart-tv-con-ia-43lb6500psb"
+        "tecnologia": "Full HD, Smart TV",
+        "precio_final": 999900,
+        "precio_formateado": "$999.900",
+        "titulo": "Combo Televisor de 43 pulgadas Full HD Smart TV con IA + Soporte de Pared Fijo TV de 32\" a 75\"",
+        "enlace": "https://www.falabella.com.co/falabella-co/product/158573665/combo-televisor-lg-de-43-pulgadas-full-hd-smart-tv-con-ia-soporte-de-pared-fijo-tv-de-32-a-75"
       },
       "50": {
         "tienda": "Falabella",
         "marca": "LG",
         "pulgadas": "50\"",
         "pulgadas_num": 50,
-        "tecnologia": "4K UHD, Smart TV",
-        "precio_final": 1399900,
-        "precio_formateado": "$1.399.900",
-        "titulo": "Televisor 50 pulgadas 4K Ultra HD 50ua731c0sb Smart TV",
-        "enlace": "https://www.falabella.com.co/falabella-co/product/155772412/televisor-lg-50-pulgadas-4k-ultra-hd-50ua731c0sb-smart-tv"
+        "tecnologia": "NanoCell, 4K UHD, webOS",
+        "precio_final": 1369900,
+        "precio_formateado": "$1.369.900",
+        "titulo": "Televisor 50\" Pulgadas NanoCell 4K UHD Smart TV WebOS con IA y Magic Remote 50NU85",
+        "enlace": "https://www.falabella.com.co/falabella-co/product/159786537/televisor-lg-50-pulgadas-nanocell-4k-uhd-smart-tv-webos-con-ia-y-magic-remote-50nu85"
       },
       "55": {
         "tienda": "Falabella",
@@ -90,8 +90,8 @@
         "pulgadas": "58\"",
         "pulgadas_num": 58,
         "tecnologia": "NanoCell, 4K UHD, webOS",
-        "precio_final": 1599900,
-        "precio_formateado": "$1.599.900",
+        "precio_final": 1699900,
+        "precio_formateado": "$1.699.900",
         "titulo": "Televisor 58 pulgadas NANO 4K UHD webOs26 channels gratís 58NU850BPSD",
         "enlace": "https://www.falabella.com.co/falabella-co/product/73669874/tv-58-uhd-lg-58nu850bpsd-awcq"
       },
@@ -114,23 +114,13 @@
         "marca": "Hisense",
         "pulgadas": "43\"",
         "pulgadas_num": 43,
-        "tecnologia": "QLED, 4K UHD",
-        "precio_final": 899900,
-        "precio_formateado": "$899.900",
-        "titulo": "Televisor | 43 Pulgadas | Hi-QLED 4K | 43Q6QV",
-        "enlace": "https://www.falabella.com.co/falabella-co/product/73261424/Televisor-Hisense-43-Pulgadas-QLED-4K-Dolby-Vision-43Q6QV"
+        "tecnologia": "4K UHD, VIDAA OS",
+        "precio_final": 1054000,
+        "precio_formateado": "$1.054.000",
+        "titulo": "Televisor 43” 4K Smart VIDAA OS",
+        "enlace": "https://www.falabella.com.co/falabella-co/product/140853437/Televisor-Hisense-43%E2%80%9D-4K-Smart-VIDAA-OS"
       },
-      "50": {
-        "tienda": "Falabella",
-        "marca": "Hisense",
-        "pulgadas": "50\"",
-        "pulgadas_num": 50,
-        "tecnologia": "4K UHD, Google TV",
-        "precio_final": 1369999,
-        "precio_formateado": "$1.369.999",
-        "titulo": "Televisor 50\" Pulgadas 50A6S Smart TV 4K UHD con Google TV",
-        "enlace": "https://www.falabella.com.co/falabella-co/product/158850085/televisor-hisense-50-pulgadas-50a6s-smart-tv-4k-uhd-con-google-tv"
-      },
+      "50": null,
       "55": {
         "tienda": "Falabella",
         "marca": "Hisense",
@@ -149,11 +139,11 @@
         "marca": "Hisense",
         "pulgadas": "65\"",
         "pulgadas_num": 65,
-        "tecnologia": "QLED, 4K UHD, VIDAA OS",
-        "precio_final": 1839900,
-        "precio_formateado": "$1.839.900",
-        "titulo": "Televisor 65\" QD5SV QLED UHD 4K Smart Tv con Dolby Vision y VIDAA",
-        "enlace": "https://www.falabella.com.co/falabella-co/product/159560279/televisor-hisense-65-qd5sv-qled-uhd-4k-smart-tv-con-dolby-vision-y-vidaa"
+        "tecnologia": "QLED, 4K UHD, Smart TV",
+        "precio_final": 2022900,
+        "precio_formateado": "$2.022.900",
+        "titulo": "Televisor 65 Pulgadas QLED Smart TV UHD 4K 65QD5SV",
+        "enlace": "https://www.falabella.com.co/falabella-co/product/153411386/televisor-hisense-65-pulgadas-qled-smart-tv-uhd-4k-65qd5sv"
       }
     }
   },
@@ -162,10 +152,10 @@
       "pulgadas": "43\"",
       "pulgadas_num": 43,
       "ganador": {
-        "marca": "Hisense",
-        "precio_formateado": "$899.900",
+        "marca": "LG",
+        "precio_formateado": "$999.900",
         "tienda": "Falabella",
-        "enlace": "https://www.falabella.com.co/falabella-co/product/73261424/Televisor-Hisense-43-Pulgadas-QLED-4K-Dolby-Vision-43Q6QV"
+        "enlace": "https://www.falabella.com.co/falabella-co/product/158573665/combo-televisor-lg-de-43-pulgadas-full-hd-smart-tv-con-ia-soporte-de-pared-fijo-tv-de-32-a-75"
       },
       "samsung": {
         "tienda": "Falabella",
@@ -183,32 +173,32 @@
         "marca": "LG",
         "pulgadas": "43\"",
         "pulgadas_num": 43,
-        "tecnologia": "LED, Full HD, Smart TV",
-        "precio_final": 979900,
-        "precio_formateado": "$979.900",
-        "titulo": "Televisor 43\" LED Full HD Smart TV con IA 43LB6500PSB",
-        "enlace": "https://www.falabella.com.co/falabella-co/product/157940532/televisor-lg-43-led-full-hd-smart-tv-con-ia-43lb6500psb"
+        "tecnologia": "Full HD, Smart TV",
+        "precio_final": 999900,
+        "precio_formateado": "$999.900",
+        "titulo": "Combo Televisor de 43 pulgadas Full HD Smart TV con IA + Soporte de Pared Fijo TV de 32\" a 75\"",
+        "enlace": "https://www.falabella.com.co/falabella-co/product/158573665/combo-televisor-lg-de-43-pulgadas-full-hd-smart-tv-con-ia-soporte-de-pared-fijo-tv-de-32-a-75"
       },
       "hisense": {
         "tienda": "Falabella",
         "marca": "Hisense",
         "pulgadas": "43\"",
         "pulgadas_num": 43,
-        "tecnologia": "QLED, 4K UHD",
-        "precio_final": 899900,
-        "precio_formateado": "$899.900",
-        "titulo": "Televisor | 43 Pulgadas | Hi-QLED 4K | 43Q6QV",
-        "enlace": "https://www.falabella.com.co/falabella-co/product/73261424/Televisor-Hisense-43-Pulgadas-QLED-4K-Dolby-Vision-43Q6QV"
+        "tecnologia": "4K UHD, VIDAA OS",
+        "precio_final": 1054000,
+        "precio_formateado": "$1.054.000",
+        "titulo": "Televisor 43” 4K Smart VIDAA OS",
+        "enlace": "https://www.falabella.com.co/falabella-co/product/140853437/Televisor-Hisense-43%E2%80%9D-4K-Smart-VIDAA-OS"
       }
     },
     {
       "pulgadas": "50\"",
       "pulgadas_num": 50,
       "ganador": {
-        "marca": "Hisense",
-        "precio_formateado": "$1.369.999",
+        "marca": "LG",
+        "precio_formateado": "$1.369.900",
         "tienda": "Falabella",
-        "enlace": "https://www.falabella.com.co/falabella-co/product/158850085/televisor-hisense-50-pulgadas-50a6s-smart-tv-4k-uhd-con-google-tv"
+        "enlace": "https://www.falabella.com.co/falabella-co/product/159786537/televisor-lg-50-pulgadas-nanocell-4k-uhd-smart-tv-webos-con-ia-y-magic-remote-50nu85"
       },
       "samsung": {
         "tienda": "Falabella",
@@ -226,23 +216,13 @@
         "marca": "LG",
         "pulgadas": "50\"",
         "pulgadas_num": 50,
-        "tecnologia": "4K UHD, Smart TV",
-        "precio_final": 1399900,
-        "precio_formateado": "$1.399.900",
-        "titulo": "Televisor 50 pulgadas 4K Ultra HD 50ua731c0sb Smart TV",
-        "enlace": "https://www.falabella.com.co/falabella-co/product/155772412/televisor-lg-50-pulgadas-4k-ultra-hd-50ua731c0sb-smart-tv"
+        "tecnologia": "NanoCell, 4K UHD, webOS",
+        "precio_final": 1369900,
+        "precio_formateado": "$1.369.900",
+        "titulo": "Televisor 50\" Pulgadas NanoCell 4K UHD Smart TV WebOS con IA y Magic Remote 50NU85",
+        "enlace": "https://www.falabella.com.co/falabella-co/product/159786537/televisor-lg-50-pulgadas-nanocell-4k-uhd-smart-tv-webos-con-ia-y-magic-remote-50nu85"
       },
-      "hisense": {
-        "tienda": "Falabella",
-        "marca": "Hisense",
-        "pulgadas": "50\"",
-        "pulgadas_num": 50,
-        "tecnologia": "4K UHD, Google TV",
-        "precio_final": 1369999,
-        "precio_formateado": "$1.369.999",
-        "titulo": "Televisor 50\" Pulgadas 50A6S Smart TV 4K UHD con Google TV",
-        "enlace": "https://www.falabella.com.co/falabella-co/product/158850085/televisor-hisense-50-pulgadas-50a6s-smart-tv-4k-uhd-con-google-tv"
-      }
+      "hisense": null
     },
     {
       "pulgadas": "55\"",
@@ -313,8 +293,8 @@
         "pulgadas": "58\"",
         "pulgadas_num": 58,
         "tecnologia": "NanoCell, 4K UHD, webOS",
-        "precio_final": 1599900,
-        "precio_formateado": "$1.599.900",
+        "precio_final": 1699900,
+        "precio_formateado": "$1.699.900",
         "titulo": "Televisor 58 pulgadas NANO 4K UHD webOs26 channels gratís 58NU850BPSD",
         "enlace": "https://www.falabella.com.co/falabella-co/product/73669874/tv-58-uhd-lg-58nu850bpsd-awcq"
       },
@@ -338,9 +318,9 @@
       "pulgadas_num": 65,
       "ganador": {
         "marca": "Hisense",
-        "precio_formateado": "$1.839.900",
+        "precio_formateado": "$2.022.900",
         "tienda": "Falabella",
-        "enlace": "https://www.falabella.com.co/falabella-co/product/159560279/televisor-hisense-65-qd5sv-qled-uhd-4k-smart-tv-con-dolby-vision-y-vidaa"
+        "enlace": "https://www.falabella.com.co/falabella-co/product/153411386/televisor-hisense-65-pulgadas-qled-smart-tv-uhd-4k-65qd5sv"
       },
       "samsung": null,
       "lg": {
@@ -359,11 +339,11 @@
         "marca": "Hisense",
         "pulgadas": "65\"",
         "pulgadas_num": 65,
-        "tecnologia": "QLED, 4K UHD, VIDAA OS",
-        "precio_final": 1839900,
-        "precio_formateado": "$1.839.900",
-        "titulo": "Televisor 65\" QD5SV QLED UHD 4K Smart Tv con Dolby Vision y VIDAA",
-        "enlace": "https://www.falabella.com.co/falabella-co/product/159560279/televisor-hisense-65-qd5sv-qled-uhd-4k-smart-tv-con-dolby-vision-y-vidaa"
+        "tecnologia": "QLED, 4K UHD, Smart TV",
+        "precio_final": 2022900,
+        "precio_formateado": "$2.022.900",
+        "titulo": "Televisor 65 Pulgadas QLED Smart TV UHD 4K 65QD5SV",
+        "enlace": "https://www.falabella.com.co/falabella-co/product/153411386/televisor-hisense-65-pulgadas-qled-smart-tv-uhd-4k-65qd5sv"
       }
     }
   ]
