@@ -1,6 +1,6 @@
 {
-  "fecha_verificacion": "4 de diciembre de 2026, 07:37 PM",
-  "timestamp_iso": "2026-12-04T19:37:16.247788",
+  "fecha_verificacion": "5 de diciembre de 2026, 07:05 PM",
+  "timestamp_iso": "2026-12-05T19:05:30.458524",
   "marcas": {
     "Samsung": {
       "43": {
@@ -9,10 +9,10 @@
         "pulgadas": "43\"",
         "pulgadas_num": 43,
         "tecnologia": "Crystal UHD, 4K UHD, Smart TV",
-        "precio_final": 1272900,
-        "precio_formateado": "$1.272.900",
-        "titulo": "Televisor 43 Pulgadas Crystal UHD 4K Smart TV UN43U8500",
-        "enlace": "https://www.falabella.com.co/falabella-co/product/157967288/televisor-samsung-43-pulgadas-crystal-uhd-4k-smart-tv-un43u8500"
+        "precio_final": 1275500,
+        "precio_formateado": "$1.275.500",
+        "titulo": "Televisor 43 Pulgadas 4K UHD Crystal Smart Tv UN43U8000FK Vision IA",
+        "enlace": "https://www.falabella.com.co/falabella-co/product/156775901/televisor-samsung-43-pulgadas-4k-uhd-crystal-smart-tv-un43u8000fk-vision-ia"
       },
       "50": {
         "tienda": "Éxito",
@@ -67,11 +67,11 @@
         "marca": "LG",
         "pulgadas": "50\"",
         "pulgadas_num": 50,
-        "tecnologia": "NanoCell, 4K UHD, webOS",
+        "tecnologia": "LED, 4K UHD, Smart TV",
         "precio_final": 1399900,
         "precio_formateado": "$1.399.900",
-        "titulo": "Televisor Lg 50 Pulgadas Pulgadas 50Nu85 Nano 4K Uhd Smart Tv Webos Con Ia + Control Magic",
-        "enlace": "https://www.exito.com/televisor-lg-50-pulgadas-pulgadas-50nu85-nano-4k-uhd-smart-tv-webos-con-ia-control-magic-105259794-mp/p"
+        "titulo": "Televisor LG 50 pulgadas LED Uhd4K Smart TV 50UA7300PSB",
+        "enlace": "https://www.exito.com/televisor-lg-50-pulgadas-led-uhd-4k-smart-tv-50ua7300psbawcq-3213213/p"
       },
       "55": {
         "tienda": "Falabella",
@@ -90,8 +90,8 @@
         "pulgadas": "58\"",
         "pulgadas_num": 58,
         "tecnologia": "NanoCell, 4K UHD, webOS",
-        "precio_final": 1749900,
-        "precio_formateado": "$1.749.900",
+        "precio_final": 1699900,
+        "precio_formateado": "$1.699.900",
         "titulo": "Televisor 58 pulgadas NANO 4K UHD webOs26 channels gratís 58NU850BPSD",
         "enlace": "https://www.falabella.com.co/falabella-co/product/73669874/tv-58-uhd-lg-58nu850bpsd-awcq"
       },
@@ -173,10 +173,10 @@
         "pulgadas": "43\"",
         "pulgadas_num": 43,
         "tecnologia": "Crystal UHD, 4K UHD, Smart TV",
-        "precio_final": 1272900,
-        "precio_formateado": "$1.272.900",
-        "titulo": "Televisor 43 Pulgadas Crystal UHD 4K Smart TV UN43U8500",
-        "enlace": "https://www.falabella.com.co/falabella-co/product/157967288/televisor-samsung-43-pulgadas-crystal-uhd-4k-smart-tv-un43u8500"
+        "precio_final": 1275500,
+        "precio_formateado": "$1.275.500",
+        "titulo": "Televisor 43 Pulgadas 4K UHD Crystal Smart Tv UN43U8000FK Vision IA",
+        "enlace": "https://www.falabella.com.co/falabella-co/product/156775901/televisor-samsung-43-pulgadas-4k-uhd-crystal-smart-tv-un43u8000fk-vision-ia"
       },
       "lg": {
         "tienda": "Falabella",
@@ -226,11 +226,11 @@
         "marca": "LG",
         "pulgadas": "50\"",
         "pulgadas_num": 50,
-        "tecnologia": "NanoCell, 4K UHD, webOS",
+        "tecnologia": "LED, 4K UHD, Smart TV",
         "precio_final": 1399900,
         "precio_formateado": "$1.399.900",
-        "titulo": "Televisor Lg 50 Pulgadas Pulgadas 50Nu85 Nano 4K Uhd Smart Tv Webos Con Ia + Control Magic",
-        "enlace": "https://www.exito.com/televisor-lg-50-pulgadas-pulgadas-50nu85-nano-4k-uhd-smart-tv-webos-con-ia-control-magic-105259794-mp/p"
+        "titulo": "Televisor LG 50 pulgadas LED Uhd4K Smart TV 50UA7300PSB",
+        "enlace": "https://www.exito.com/televisor-lg-50-pulgadas-led-uhd-4k-smart-tv-50ua7300psbawcq-3213213/p"
       },
       "hisense": {
         "tienda": "Éxito",
@@ -313,8 +313,8 @@
         "pulgadas": "58\"",
         "pulgadas_num": 58,
         "tecnologia": "NanoCell, 4K UHD, webOS",
-        "precio_final": 1749900,
-        "precio_formateado": "$1.749.900",
+        "precio_final": 1699900,
+        "precio_formateado": "$1.699.900",
         "titulo": "Televisor 58 pulgadas NANO 4K UHD webOs26 channels gratís 58NU850BPSD",
         "enlace": "https://www.falabella.com.co/falabella-co/product/73669874/tv-58-uhd-lg-58nu850bpsd-awcq"
       },
