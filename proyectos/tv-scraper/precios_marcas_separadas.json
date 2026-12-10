@@ -1,6 +1,6 @@
 {
-  "fecha_verificacion": "8 de diciembre de 2026, 10:15 PM",
-  "timestamp_iso": "2026-12-08T22:15:10.417869",
+  "fecha_verificacion": "10 de diciembre de 2026, 01:18 AM",
+  "timestamp_iso": "2026-12-10T01:18:39.388132",
   "marcas": {
     "Samsung": {
       "43": {
@@ -9,21 +9,21 @@
         "pulgadas": "43\"",
         "pulgadas_num": 43,
         "tecnologia": "Crystal UHD, 4K UHD, Smart TV",
-        "precio_final": 1275500,
-        "precio_formateado": "$1.275.500",
+        "precio_final": 1285500,
+        "precio_formateado": "$1.285.500",
         "titulo": "Televisor 43 Pulgadas 4K UHD Crystal Smart Tv UN43U8000FK Vision IA",
         "enlace": "https://www.falabella.com.co/falabella-co/product/156775901/televisor-samsung-43-pulgadas-4k-uhd-crystal-smart-tv-un43u8000fk-vision-ia"
       },
       "50": {
-        "tienda": "Falabella",
+        "tienda": "Éxito",
         "marca": "Samsung",
         "pulgadas": "50\"",
         "pulgadas_num": 50,
-        "tecnologia": "Mini LED, Smart TV",
-        "precio_final": 1599900,
-        "precio_formateado": "$1.599.900",
-        "titulo": "Televisor Smart tv 50” Mini LED M60H (2026)",
-        "enlace": "https://www.falabella.com.co/falabella-co/product/157921262/televisor-samsung-smart-tv-50-mini-led-m60h-2026"
+        "tecnologia": "Mini LED, Full HD, Smart TV",
+        "precio_final": 1399900,
+        "precio_formateado": "$1.399.900",
+        "titulo": "Televisor SAMSUNG 50 pulgadas Mini LED Fhd Smart TV UN50M60HAKXZL",
+        "enlace": "https://www.exito.com/televisor-samsung-50-pulgadas-mini-led-uhd-4k-smart-tv-un50m60hakxzl-3263624/p"
       },
       "55": {
         "tienda": "Falabella",
@@ -63,15 +63,15 @@
         "enlace": "https://www.falabella.com.co/falabella-co/product/159983401/televisor-lg-43-led-full-hd-smart-tv-con-ia-43lb6500psb"
       },
       "50": {
-        "tienda": "Falabella",
+        "tienda": "Éxito",
         "marca": "LG",
         "pulgadas": "50\"",
         "pulgadas_num": 50,
-        "tecnologia": "NanoCell, 4K UHD, webOS",
-        "precio_final": 1412900,
-        "precio_formateado": "$1.412.900",
-        "titulo": "Televisor 50\" Pulgadas 50NU85 Nano 4K UHD Smart TV webOS con IA + Control Magic",
-        "enlace": "https://www.falabella.com.co/falabella-co/product/158570932/televisor-lg-50-pulgadas-50nu85-nano-4k-uhd-smart-tv-webos-con-ia-control-magic"
+        "tecnologia": "LED, 4K UHD, Smart TV",
+        "precio_final": 1399900,
+        "precio_formateado": "$1.399.900",
+        "titulo": "Televisor LG 50 pulgadas LED Uhd4K Smart TV 50UA7300PSB",
+        "enlace": "https://www.exito.com/televisor-lg-50-pulgadas-led-uhd-4k-smart-tv-50ua7300psbawcq-3213213/p"
       },
       "55": {
         "tienda": "Falabella",
@@ -90,8 +90,8 @@
         "pulgadas": "58\"",
         "pulgadas_num": 58,
         "tecnologia": "NanoCell, 4K UHD, webOS",
-        "precio_final": 1749900,
-        "precio_formateado": "$1.749.900",
+        "precio_final": 1699900,
+        "precio_formateado": "$1.699.900",
         "titulo": "Televisor 58 pulgadas NANO 4K UHD webOs26 channels gratís 58NU850BPSD",
         "enlace": "https://www.falabella.com.co/falabella-co/product/73669874/tv-58-uhd-lg-58nu850bpsd-awcq"
       },
@@ -109,38 +109,28 @@
       }
     },
     "Hisense": {
-      "43": {
-        "tienda": "Falabella",
-        "marca": "Hisense",
-        "pulgadas": "43\"",
-        "pulgadas_num": 43,
-        "tecnologia": "QLED, VIDAA OS",
-        "precio_final": 1119000,
-        "precio_formateado": "$1.119.000",
-        "titulo": "TELEVISOR 43 Hi-QLED Q4 SMART TV 43Q4SV VIDAA U9",
-        "enlace": "https://www.falabella.com.co/falabella-co/product/154722839/televisor-hisense-43-hi-qled-q4-smart-tv-43q4sv-vidaa-u9"
-      },
+      "43": null,
       "50": {
-        "tienda": "Falabella",
+        "tienda": "Éxito",
         "marca": "Hisense",
         "pulgadas": "50\"",
         "pulgadas_num": 50,
-        "tecnologia": "QLED, 4K UHD",
-        "precio_final": 1389900,
-        "precio_formateado": "$1.389.900",
-        "titulo": "Televisor 50 Pulgadas QLED 4K QD5SV",
-        "enlace": "https://www.falabella.com.co/falabella-co/product/158018276/televisor-hisense-50-pulgadas-qled-4k-qd5sv"
+        "tecnologia": "LED, 4K UHD, Smart TV",
+        "precio_final": 949900,
+        "precio_formateado": "$949.900",
+        "titulo": "Televisor HISENSE 50 pulgadas LED Uhd4K Smart TV 50A6N",
+        "enlace": "https://www.exito.com/televisor-hisense-50-pulgadas-led-uhd-4k-smart-tv-50a6n-3161943/p"
       },
       "55": {
         "tienda": "Falabella",
         "marca": "Hisense",
         "pulgadas": "55\"",
         "pulgadas_num": 55,
-        "tecnologia": "4K UHD, VIDAA OS",
-        "precio_final": 1624900,
-        "precio_formateado": "$1.624.900",
-        "titulo": "Tv 55\" 4k Uhd Smart Tv 55a6n Vidaa",
-        "enlace": "https://www.falabella.com.co/falabella-co/product/153487221/tv-hisense-55-4k-uhd-smart-tv-55a6n-vidaa"
+        "tecnologia": "QLED, 4K UHD",
+        "precio_final": 1599900,
+        "precio_formateado": "$1.599.900",
+        "titulo": "Combo Televisor + Barra | 55 Pulgadas | Hi-QLED 4K | 55Q6QV | Barra de Sonido HS1000",
+        "enlace": "https://www.falabella.com.co/falabella-co/product/73306414/Combo-Televisor-+-Barra-Hisense-55-Pulgadas-QLED-4K-55Q6QV-Barra-de-Sonido-HS1000"
       },
       "58": null,
       "60": null,
@@ -162,10 +152,10 @@
       "pulgadas": "43\"",
       "pulgadas_num": 43,
       "ganador": {
-        "marca": "Hisense",
-        "precio_formateado": "$1.119.000",
+        "marca": "LG",
+        "precio_formateado": "$1.129.900",
         "tienda": "Falabella",
-        "enlace": "https://www.falabella.com.co/falabella-co/product/154722839/televisor-hisense-43-hi-qled-q4-smart-tv-43q4sv-vidaa-u9"
+        "enlace": "https://www.falabella.com.co/falabella-co/product/159983401/televisor-lg-43-led-full-hd-smart-tv-con-ia-43lb6500psb"
       },
       "samsung": {
         "tienda": "Falabella",
@@ -173,8 +163,8 @@
         "pulgadas": "43\"",
         "pulgadas_num": 43,
         "tecnologia": "Crystal UHD, 4K UHD, Smart TV",
-        "precio_final": 1275500,
-        "precio_formateado": "$1.275.500",
+        "precio_final": 1285500,
+        "precio_formateado": "$1.285.500",
         "titulo": "Televisor 43 Pulgadas 4K UHD Crystal Smart Tv UN43U8000FK Vision IA",
         "enlace": "https://www.falabella.com.co/falabella-co/product/156775901/televisor-samsung-43-pulgadas-4k-uhd-crystal-smart-tv-un43u8000fk-vision-ia"
       },
@@ -189,59 +179,49 @@
         "titulo": "Televisor 43\" LED Full HD Smart TV con IA 43LB6500PSB",
         "enlace": "https://www.falabella.com.co/falabella-co/product/159983401/televisor-lg-43-led-full-hd-smart-tv-con-ia-43lb6500psb"
       },
-      "hisense": {
-        "tienda": "Falabella",
-        "marca": "Hisense",
-        "pulgadas": "43\"",
-        "pulgadas_num": 43,
-        "tecnologia": "QLED, VIDAA OS",
-        "precio_final": 1119000,
-        "precio_formateado": "$1.119.000",
-        "titulo": "TELEVISOR 43 Hi-QLED Q4 SMART TV 43Q4SV VIDAA U9",
-        "enlace": "https://www.falabella.com.co/falabella-co/product/154722839/televisor-hisense-43-hi-qled-q4-smart-tv-43q4sv-vidaa-u9"
-      }
+      "hisense": null
     },
     {
       "pulgadas": "50\"",
       "pulgadas_num": 50,
       "ganador": {
         "marca": "Hisense",
-        "precio_formateado": "$1.389.900",
-        "tienda": "Falabella",
-        "enlace": "https://www.falabella.com.co/falabella-co/product/158018276/televisor-hisense-50-pulgadas-qled-4k-qd5sv"
+        "precio_formateado": "$949.900",
+        "tienda": "Éxito",
+        "enlace": "https://www.exito.com/televisor-hisense-50-pulgadas-led-uhd-4k-smart-tv-50a6n-3161943/p"
       },
       "samsung": {
-        "tienda": "Falabella",
+        "tienda": "Éxito",
         "marca": "Samsung",
         "pulgadas": "50\"",
         "pulgadas_num": 50,
-        "tecnologia": "Mini LED, Smart TV",
-        "precio_final": 1599900,
-        "precio_formateado": "$1.599.900",
-        "titulo": "Televisor Smart tv 50” Mini LED M60H (2026)",
-        "enlace": "https://www.falabella.com.co/falabella-co/product/157921262/televisor-samsung-smart-tv-50-mini-led-m60h-2026"
+        "tecnologia": "Mini LED, Full HD, Smart TV",
+        "precio_final": 1399900,
+        "precio_formateado": "$1.399.900",
+        "titulo": "Televisor SAMSUNG 50 pulgadas Mini LED Fhd Smart TV UN50M60HAKXZL",
+        "enlace": "https://www.exito.com/televisor-samsung-50-pulgadas-mini-led-uhd-4k-smart-tv-un50m60hakxzl-3263624/p"
       },
       "lg": {
-        "tienda": "Falabella",
+        "tienda": "Éxito",
         "marca": "LG",
         "pulgadas": "50\"",
         "pulgadas_num": 50,
-        "tecnologia": "NanoCell, 4K UHD, webOS",
-        "precio_final": 1412900,
-        "precio_formateado": "$1.412.900",
-        "titulo": "Televisor 50\" Pulgadas 50NU85 Nano 4K UHD Smart TV webOS con IA + Control Magic",
-        "enlace": "https://www.falabella.com.co/falabella-co/product/158570932/televisor-lg-50-pulgadas-50nu85-nano-4k-uhd-smart-tv-webos-con-ia-control-magic"
+        "tecnologia": "LED, 4K UHD, Smart TV",
+        "precio_final": 1399900,
+        "precio_formateado": "$1.399.900",
+        "titulo": "Televisor LG 50 pulgadas LED Uhd4K Smart TV 50UA7300PSB",
+        "enlace": "https://www.exito.com/televisor-lg-50-pulgadas-led-uhd-4k-smart-tv-50ua7300psbawcq-3213213/p"
       },
       "hisense": {
-        "tienda": "Falabella",
+        "tienda": "Éxito",
         "marca": "Hisense",
         "pulgadas": "50\"",
         "pulgadas_num": 50,
-        "tecnologia": "QLED, 4K UHD",
-        "precio_final": 1389900,
-        "precio_formateado": "$1.389.900",
-        "titulo": "Televisor 50 Pulgadas QLED 4K QD5SV",
-        "enlace": "https://www.falabella.com.co/falabella-co/product/158018276/televisor-hisense-50-pulgadas-qled-4k-qd5sv"
+        "tecnologia": "LED, 4K UHD, Smart TV",
+        "precio_final": 949900,
+        "precio_formateado": "$949.900",
+        "titulo": "Televisor HISENSE 50 pulgadas LED Uhd4K Smart TV 50A6N",
+        "enlace": "https://www.exito.com/televisor-hisense-50-pulgadas-led-uhd-4k-smart-tv-50a6n-3161943/p"
       }
     },
     {
@@ -280,11 +260,11 @@
         "marca": "Hisense",
         "pulgadas": "55\"",
         "pulgadas_num": 55,
-        "tecnologia": "4K UHD, VIDAA OS",
-        "precio_final": 1624900,
-        "precio_formateado": "$1.624.900",
-        "titulo": "Tv 55\" 4k Uhd Smart Tv 55a6n Vidaa",
-        "enlace": "https://www.falabella.com.co/falabella-co/product/153487221/tv-hisense-55-4k-uhd-smart-tv-55a6n-vidaa"
+        "tecnologia": "QLED, 4K UHD",
+        "precio_final": 1599900,
+        "precio_formateado": "$1.599.900",
+        "titulo": "Combo Televisor + Barra | 55 Pulgadas | Hi-QLED 4K | 55Q6QV | Barra de Sonido HS1000",
+        "enlace": "https://www.falabella.com.co/falabella-co/product/73306414/Combo-Televisor-+-Barra-Hisense-55-Pulgadas-QLED-4K-55Q6QV-Barra-de-Sonido-HS1000"
       }
     },
     {
@@ -313,8 +293,8 @@
         "pulgadas": "58\"",
         "pulgadas_num": 58,
         "tecnologia": "NanoCell, 4K UHD, webOS",
-        "precio_final": 1749900,
-        "precio_formateado": "$1.749.900",
+        "precio_final": 1699900,
+        "precio_formateado": "$1.699.900",
         "titulo": "Televisor 58 pulgadas NANO 4K UHD webOs26 channels gratís 58NU850BPSD",
         "enlace": "https://www.falabella.com.co/falabella-co/product/73669874/tv-58-uhd-lg-58nu850bpsd-awcq"
       },

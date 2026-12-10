@@ -1,12 +1,32 @@
 {
-  "fecha_verificacion": "8 de diciembre de 2026, 10:11 PM",
-  "timestamp_iso": "2026-12-08T22:11:52.677601",
+  "fecha_verificacion": "10 de diciembre de 2026, 01:15 AM",
+  "timestamp_iso": "2026-12-10T01:15:30.588433",
   "tiendas": {
     "exito": {
       "43": null,
       "50": null,
-      "55": null,
-      "58": null,
+      "55": {
+        "tienda": "Éxito",
+        "marca": "LG",
+        "pulgadas": "55\"",
+        "pulgadas_num": 55,
+        "tecnologia": "LED, 4K UHD, Smart TV",
+        "precio_final": 1649900,
+        "precio_formateado": "$1.649.900",
+        "titulo": "Televisor LG 55 pulgadas LED Uhd4K Smart TV 55UA8000PSB",
+        "enlace": "https://www.exito.com/televisor-lg-55-pulgadas-led-uhd-4k-smart-tv-55ua8000psbawc-3225918/p"
+      },
+      "58": {
+        "tienda": "Éxito",
+        "marca": "Samsung",
+        "pulgadas": "58\"",
+        "pulgadas_num": 58,
+        "tecnologia": "LED, 4K UHD, Smart TV",
+        "precio_final": 1699900,
+        "precio_formateado": "$1.699.900",
+        "titulo": "Televisor SAMSUNG 58 pulgadas LED Uhd4K Smart TV UN58U8000FKXZL",
+        "enlace": "https://www.exito.com/televisor-samsung-58-pulgadas-led-uhd-4k-smart-tv-un58u8000fkxzl-3209290/p"
+      },
       "60": null,
       "65": null
     },
@@ -17,8 +37,8 @@
         "pulgadas": "43\"",
         "pulgadas_num": 43,
         "tecnologia": "Crystal UHD, 4K UHD, Smart TV",
-        "precio_final": 1275500,
-        "precio_formateado": "$1.275.500",
+        "precio_final": 1285500,
+        "precio_formateado": "$1.285.500",
         "titulo": "Televisor 43 Pulgadas 4K UHD Crystal Smart Tv UN43U8000FK Vision IA",
         "enlace": "https://www.falabella.com.co/falabella-co/product/156775901/televisor-samsung-43-pulgadas-4k-uhd-crystal-smart-tv-un43u8000fk-vision-ia"
       },
@@ -28,8 +48,8 @@
         "pulgadas": "50\"",
         "pulgadas_num": 50,
         "tecnologia": "NanoCell, 4K UHD, Smart TV, webOS",
-        "precio_final": 1412900,
-        "precio_formateado": "$1.412.900",
+        "precio_final": 1429900,
+        "precio_formateado": "$1.429.900",
         "titulo": "Televisor 50\" Pulgadas 50NU85 Nano 4K UHD Smart TV webOS con IA + Control Magic",
         "enlace": "https://www.falabella.com.co/falabella-co/product/158570932/televisor-lg-50-pulgadas-50nu85-nano-4k-uhd-smart-tv-webos-con-ia-control-magic"
       },
@@ -50,8 +70,8 @@
         "pulgadas": "58\"",
         "pulgadas_num": 58,
         "tecnologia": "NanoCell, 4K UHD, webOS",
-        "precio_final": 1749900,
-        "precio_formateado": "$1.749.900",
+        "precio_final": 1699900,
+        "precio_formateado": "$1.699.900",
         "titulo": "Televisor 58 pulgadas NANO 4K UHD webOs26 channels gratís 58NU850BPSD",
         "enlace": "https://www.falabella.com.co/falabella-co/product/73669874/tv-58-uhd-lg-58nu850bpsd-awcq"
       },
@@ -88,7 +108,7 @@
         "tecnologia": "NanoCell, 4K UHD, Smart TV",
         "precio_final": 1599900,
         "precio_formateado": "$1.599.900",
-        "titulo": "Smart TV Nano UHD 4K 50\" Pulgadas LG 50NU855BPSA Smart TV Nano UHD 4K 50\" LG 50NU855BPSA",
+        "titulo": "Smart TV Nano UHD 4K 50\" Pulgadas LG 50NU855BPSA",
         "enlace": "https://www.jumbocolombia.com/smart-tv-nano-uhd-4k-50-lg-50nu855bpsa-438714/p"
       },
       "55": {
@@ -123,8 +143,8 @@
       "pulgadas_num": 43,
       "ganador": {
         "tienda": "Falabella",
-        "precio": 1275500,
-        "precio_formateado": "$1.275.500",
+        "precio": 1285500,
+        "precio_formateado": "$1.285.500",
         "marca": "Samsung",
         "enlace": "https://www.falabella.com.co/falabella-co/product/156775901/televisor-samsung-43-pulgadas-4k-uhd-crystal-smart-tv-un43u8000fk-vision-ia"
       },
@@ -135,8 +155,8 @@
         "pulgadas": "43\"",
         "pulgadas_num": 43,
         "tecnologia": "Crystal UHD, 4K UHD, Smart TV",
-        "precio_final": 1275500,
-        "precio_formateado": "$1.275.500",
+        "precio_final": 1285500,
+        "precio_formateado": "$1.285.500",
         "titulo": "Televisor 43 Pulgadas 4K UHD Crystal Smart Tv UN43U8000FK Vision IA",
         "enlace": "https://www.falabella.com.co/falabella-co/product/156775901/televisor-samsung-43-pulgadas-4k-uhd-crystal-smart-tv-un43u8000fk-vision-ia"
       },
@@ -157,8 +177,8 @@
       "pulgadas_num": 50,
       "ganador": {
         "tienda": "Falabella",
-        "precio": 1412900,
-        "precio_formateado": "$1.412.900",
+        "precio": 1429900,
+        "precio_formateado": "$1.429.900",
         "marca": "LG",
         "enlace": "https://www.falabella.com.co/falabella-co/product/158570932/televisor-lg-50-pulgadas-50nu85-nano-4k-uhd-smart-tv-webos-con-ia-control-magic"
       },
@@ -169,8 +189,8 @@
         "pulgadas": "50\"",
         "pulgadas_num": 50,
         "tecnologia": "NanoCell, 4K UHD, Smart TV, webOS",
-        "precio_final": 1412900,
-        "precio_formateado": "$1.412.900",
+        "precio_final": 1429900,
+        "precio_formateado": "$1.429.900",
         "titulo": "Televisor 50\" Pulgadas 50NU85 Nano 4K UHD Smart TV webOS con IA + Control Magic",
         "enlace": "https://www.falabella.com.co/falabella-co/product/158570932/televisor-lg-50-pulgadas-50nu85-nano-4k-uhd-smart-tv-webos-con-ia-control-magic"
       },
@@ -182,7 +202,7 @@
         "tecnologia": "NanoCell, 4K UHD, Smart TV",
         "precio_final": 1599900,
         "precio_formateado": "$1.599.900",
-        "titulo": "Smart TV Nano UHD 4K 50\" Pulgadas LG 50NU855BPSA Smart TV Nano UHD 4K 50\" LG 50NU855BPSA",
+        "titulo": "Smart TV Nano UHD 4K 50\" Pulgadas LG 50NU855BPSA",
         "enlace": "https://www.jumbocolombia.com/smart-tv-nano-uhd-4k-50-lg-50nu855bpsa-438714/p"
       }
     },
@@ -196,7 +216,17 @@
         "marca": "Samsung",
         "enlace": "https://www.falabella.com.co/falabella-co/product/73658705/tv-55-samsungung-uhd-55u8000hkxzl"
       },
-      "exito": null,
+      "exito": {
+        "tienda": "Éxito",
+        "marca": "LG",
+        "pulgadas": "55\"",
+        "pulgadas_num": 55,
+        "tecnologia": "LED, 4K UHD, Smart TV",
+        "precio_final": 1649900,
+        "precio_formateado": "$1.649.900",
+        "titulo": "Televisor LG 55 pulgadas LED Uhd4K Smart TV 55UA8000PSB",
+        "enlace": "https://www.exito.com/televisor-lg-55-pulgadas-led-uhd-4k-smart-tv-55ua8000psbawc-3225918/p"
+      },
       "falabella": {
         "tienda": "Falabella",
         "marca": "Samsung",
@@ -224,21 +254,31 @@
       "pulgadas": "58\"",
       "pulgadas_num": 58,
       "ganador": {
-        "tienda": "Falabella",
-        "precio": 1749900,
-        "precio_formateado": "$1.749.900",
-        "marca": "LG",
-        "enlace": "https://www.falabella.com.co/falabella-co/product/73669874/tv-58-uhd-lg-58nu850bpsd-awcq"
+        "tienda": "Éxito",
+        "precio": 1699900,
+        "precio_formateado": "$1.699.900",
+        "marca": "Samsung",
+        "enlace": "https://www.exito.com/televisor-samsung-58-pulgadas-led-uhd-4k-smart-tv-un58u8000fkxzl-3209290/p"
       },
-      "exito": null,
+      "exito": {
+        "tienda": "Éxito",
+        "marca": "Samsung",
+        "pulgadas": "58\"",
+        "pulgadas_num": 58,
+        "tecnologia": "LED, 4K UHD, Smart TV",
+        "precio_final": 1699900,
+        "precio_formateado": "$1.699.900",
+        "titulo": "Televisor SAMSUNG 58 pulgadas LED Uhd4K Smart TV UN58U8000FKXZL",
+        "enlace": "https://www.exito.com/televisor-samsung-58-pulgadas-led-uhd-4k-smart-tv-un58u8000fkxzl-3209290/p"
+      },
       "falabella": {
         "tienda": "Falabella",
         "marca": "LG",
         "pulgadas": "58\"",
         "pulgadas_num": 58,
         "tecnologia": "NanoCell, 4K UHD, webOS",
-        "precio_final": 1749900,
-        "precio_formateado": "$1.749.900",
+        "precio_final": 1699900,
+        "precio_formateado": "$1.699.900",
         "titulo": "Televisor 58 pulgadas NANO 4K UHD webOs26 channels gratís 58NU850BPSD",
         "enlace": "https://www.falabella.com.co/falabella-co/product/73669874/tv-58-uhd-lg-58nu850bpsd-awcq"
       },
