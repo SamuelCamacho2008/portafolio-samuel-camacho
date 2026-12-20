@@ -1,6 +1,6 @@
 {
-  "fecha_verificacion": "19 de diciembre de 2026, 03:40 PM",
-  "timestamp_iso": "2026-12-19T15:40:43.486475",
+  "fecha_verificacion": "20 de diciembre de 2026, 03:56 PM",
+  "timestamp_iso": "2026-12-20T15:56:18.574548",
   "tiendas": {
     "exito": {
       "43": null,
@@ -16,11 +16,11 @@
         "marca": "LG",
         "pulgadas": "43\"",
         "pulgadas_num": 43,
-        "tecnologia": "NanoCell, 4K UHD, webOS",
+        "tecnologia": "NanoCell, 4K UHD, Smart TV",
         "precio_final": 1349900,
         "precio_formateado": "$1.349.900",
-        "titulo": "Televisor 43 Pulgadas Nano 4k Uhd Webos26  Channels Gratís. 43nu850bpsa",
-        "enlace": "https://www.falabella.com.co/falabella-co/product/158032018/televisor-43-pulgadas-nano-4k-uhd-webos26-channels-gratis-43nu850bpsa-lg"
+        "titulo": "Televisor 43 Pulgadas Nano Uhd 4k Smart Tv",
+        "enlace": "https://www.falabella.com.co/falabella-co/product/156672820/televisor-lg-43-pulgadas-nano-uhd-4k-smart-tv"
       },
       "50": {
         "tienda": "Falabella",
@@ -112,7 +112,7 @@
         "tecnologia": "NanoCell, 4K UHD, Smart TV",
         "precio_final": 2199900,
         "precio_formateado": "$2.199.900",
-        "titulo": "Smart TV 4K Ultra HD Nano 65\" Pulgadas LG 65NU850BPSA",
+        "titulo": "Smart TV 4K Ultra HD Nano 65\" Pulgadas LG 65NU850BPSA Smart TV 4K Ultra HD 65\" LG 65NU850BPSA",
         "enlace": "https://www.jumbocolombia.com/smart-tv-4k-ultra-hd-nano-65-pulgadas-lg-65nu850bpsa-3745300/p"
       }
     }
@@ -134,11 +134,11 @@
         "marca": "LG",
         "pulgadas": "43\"",
         "pulgadas_num": 43,
-        "tecnologia": "NanoCell, 4K UHD, webOS",
+        "tecnologia": "NanoCell, 4K UHD, Smart TV",
         "precio_final": 1349900,
         "precio_formateado": "$1.349.900",
-        "titulo": "Televisor 43 Pulgadas Nano 4k Uhd Webos26  Channels Gratís. 43nu850bpsa",
-        "enlace": "https://www.falabella.com.co/falabella-co/product/158032018/televisor-43-pulgadas-nano-4k-uhd-webos26-channels-gratis-43nu850bpsa-lg"
+        "titulo": "Televisor 43 Pulgadas Nano Uhd 4k Smart Tv",
+        "enlace": "https://www.falabella.com.co/falabella-co/product/156672820/televisor-lg-43-pulgadas-nano-uhd-4k-smart-tv"
       },
       "jumbo": {
         "tienda": "Jumbo",
@@ -288,7 +288,7 @@
         "tecnologia": "NanoCell, 4K UHD, Smart TV",
         "precio_final": 2199900,
         "precio_formateado": "$2.199.900",
-        "titulo": "Smart TV 4K Ultra HD Nano 65\" Pulgadas LG 65NU850BPSA",
+        "titulo": "Smart TV 4K Ultra HD Nano 65\" Pulgadas LG 65NU850BPSA Smart TV 4K Ultra HD 65\" LG 65NU850BPSA",
         "enlace": "https://www.jumbocolombia.com/smart-tv-4k-ultra-hd-nano-65-pulgadas-lg-65nu850bpsa-3745300/p"
       }
     }
