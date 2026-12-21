@@ -1,29 +1,29 @@
 {
-  "fecha_verificacion": "20 de diciembre de 2026, 03:59 PM",
-  "timestamp_iso": "2026-12-20T15:59:52.491477",
+  "fecha_verificacion": "21 de diciembre de 2026, 08:05 PM",
+  "timestamp_iso": "2026-12-21T20:05:25.420951",
   "marcas": {
     "Samsung": {
       "43": {
-        "tienda": "Éxito",
+        "tienda": "Falabella",
         "marca": "Samsung",
         "pulgadas": "43\"",
         "pulgadas_num": 43,
-        "tecnologia": "Mini LED, 4K UHD, Smart TV",
-        "precio_final": 1315894,
-        "precio_formateado": "$1.315.894",
-        "titulo": "Televisor SAMSUNG 43 pulgadas Mini LED Uhd4K Smart TV UN43M75HAKXZL",
-        "enlace": "https://www.exito.com/televisor-samsung-43-pulgadas-mini-led-uhd-4k-smart-tv-un43m75hakxzl-3250767/p"
+        "tecnologia": "QLED, 4K UHD, Smart TV",
+        "precio_final": 1375500,
+        "precio_formateado": "$1.375.500",
+        "titulo": "Televisor Smart TV QLED 43 Pulgadas Q7FA 4K Vision AI",
+        "enlace": "https://www.falabella.com.co/falabella-co/product/155430462/televisor-samsung-smart-tv-qled-43-pulgadas-q7fa-4k-vision-ai"
       },
       "50": {
         "tienda": "Falabella",
         "marca": "Samsung",
         "pulgadas": "50\"",
         "pulgadas_num": 50,
-        "tecnologia": "Mini LED",
-        "precio_final": 1549900,
-        "precio_formateado": "$1.549.900",
-        "titulo": "Televisor 50 Pulgadas Mini Led + Barra de Sonido Hw-b400f FUN50M75HAKXZ",
-        "enlace": "https://www.falabella.com.co/falabella-co/product/155772393/televisor-50-pulgadas-mini-led-barra-de-sonido-hw-b400f-samsung-f-un50m75hakxz"
+        "tecnologia": "Mini LED, 4K UHD, Smart TV",
+        "precio_final": 1595500,
+        "precio_formateado": "$1.595.500",
+        "titulo": "Televisor Smart tv 50 Pulgadas 4k Mini LED M60H Vision IA",
+        "enlace": "https://www.falabella.com.co/falabella-co/product/158432045/televisor-samsung-smart-tv-50-pulgadas-4k-mini-led-m60h-vision-ia"
       },
       "55": {
         "tienda": "Falabella",
@@ -31,10 +31,10 @@
         "pulgadas": "55\"",
         "pulgadas_num": 55,
         "tecnologia": "4K UHD",
-        "precio_final": 1499900,
-        "precio_formateado": "$1.499.900",
-        "titulo": "Televisor 55 Pulgadas Uhd Un55u8000hkxzl",
-        "enlace": "https://www.falabella.com.co/falabella-co/product/155772424/televisor-55-pulgadas-uhd-un55u8000hkxzl-samsung"
+        "precio_final": 1599900,
+        "precio_formateado": "$1.599.900",
+        "titulo": "Televisor I 55 Pulgadas I 4K I Uhd I Un55U8000Hkxzl",
+        "enlace": "https://www.falabella.com.co/falabella-co/product/73658705/tv-55-samsungung-uhd-55u8000hkxzl"
       },
       "58": {
         "tienda": "Falabella",
@@ -42,10 +42,10 @@
         "pulgadas": "58\"",
         "pulgadas_num": 58,
         "tecnologia": "LED, 4K UHD, Smart TV",
-        "precio_final": 1859000,
-        "precio_formateado": "$1.859.000",
-        "titulo": "Televisor 58 pulgadas LED Uhd4K Smart TV UN58U8000HKXZL",
-        "enlace": "https://www.falabella.com.co/falabella-co/product/157739281/televisor-samsung-58-pulgadas-led-uhd4k-smart-tv-un58u8000hkxzl"
+        "precio_final": 1799000,
+        "precio_formateado": "$1.799.000",
+        "titulo": "Televisor 58 pulgadas LED Uhd4K Smart TV UN58U8000FKXZL",
+        "enlace": "https://www.falabella.com.co/falabella-co/product/138484978/televisor-samsung-58-pulgadas-led-uhd4k-smart-tv-un58u8000fkxzl"
       },
       "60": null,
       "65": null
@@ -109,25 +109,15 @@
       }
     },
     "Hisense": {
-      "43": {
-        "tienda": "Éxito",
-        "marca": "Hisense",
-        "pulgadas": "43\"",
-        "pulgadas_num": 43,
-        "tecnologia": "QLED, Full HD, Smart TV",
-        "precio_final": 799900,
-        "precio_formateado": "$799.900",
-        "titulo": "Televisor HISENSE 43 pulgadas QLED Fhd Smart TV 43Q4SV",
-        "enlace": "https://www.exito.com/televisor-hisense-43-pulgadas-qled-fhd-smart-tv-43q4sv-3242627/p"
-      },
+      "43": null,
       "50": {
         "tienda": "Falabella",
         "marca": "Hisense",
         "pulgadas": "50\"",
         "pulgadas_num": 50,
         "tecnologia": "QLED, Full HD",
-        "precio_final": 1199900,
-        "precio_formateado": "$1.199.900",
+        "precio_final": 1099900,
+        "precio_formateado": "$1.099.900",
         "titulo": "Televisor | 50 Pulgadas | Hi-QLED FHD | 50Q4SV",
         "enlace": "https://www.falabella.com.co/falabella-co/product/73568537/tv-qled-50-hisense-fhd-50q4sv"
       },
@@ -162,21 +152,21 @@
       "pulgadas": "43\"",
       "pulgadas_num": 43,
       "ganador": {
-        "marca": "Hisense",
-        "precio_formateado": "$799.900",
-        "tienda": "Éxito",
-        "enlace": "https://www.exito.com/televisor-hisense-43-pulgadas-qled-fhd-smart-tv-43q4sv-3242627/p"
+        "marca": "LG",
+        "precio_formateado": "$1.129.900",
+        "tienda": "Falabella",
+        "enlace": "https://www.falabella.com.co/falabella-co/product/159983401/televisor-lg-43-led-full-hd-smart-tv-con-ia-43lb6500psb"
       },
       "samsung": {
-        "tienda": "Éxito",
+        "tienda": "Falabella",
         "marca": "Samsung",
         "pulgadas": "43\"",
         "pulgadas_num": 43,
-        "tecnologia": "Mini LED, 4K UHD, Smart TV",
-        "precio_final": 1315894,
-        "precio_formateado": "$1.315.894",
-        "titulo": "Televisor SAMSUNG 43 pulgadas Mini LED Uhd4K Smart TV UN43M75HAKXZL",
-        "enlace": "https://www.exito.com/televisor-samsung-43-pulgadas-mini-led-uhd-4k-smart-tv-un43m75hakxzl-3250767/p"
+        "tecnologia": "QLED, 4K UHD, Smart TV",
+        "precio_final": 1375500,
+        "precio_formateado": "$1.375.500",
+        "titulo": "Televisor Smart TV QLED 43 Pulgadas Q7FA 4K Vision AI",
+        "enlace": "https://www.falabella.com.co/falabella-co/product/155430462/televisor-samsung-smart-tv-qled-43-pulgadas-q7fa-4k-vision-ai"
       },
       "lg": {
         "tienda": "Falabella",
@@ -189,24 +179,14 @@
         "titulo": "Televisor 43\" LED Full HD Smart TV con IA 43LB6500PSB",
         "enlace": "https://www.falabella.com.co/falabella-co/product/159983401/televisor-lg-43-led-full-hd-smart-tv-con-ia-43lb6500psb"
       },
-      "hisense": {
-        "tienda": "Éxito",
-        "marca": "Hisense",
-        "pulgadas": "43\"",
-        "pulgadas_num": 43,
-        "tecnologia": "QLED, Full HD, Smart TV",
-        "precio_final": 799900,
-        "precio_formateado": "$799.900",
-        "titulo": "Televisor HISENSE 43 pulgadas QLED Fhd Smart TV 43Q4SV",
-        "enlace": "https://www.exito.com/televisor-hisense-43-pulgadas-qled-fhd-smart-tv-43q4sv-3242627/p"
-      }
+      "hisense": null
     },
     {
       "pulgadas": "50\"",
       "pulgadas_num": 50,
       "ganador": {
         "marca": "Hisense",
-        "precio_formateado": "$1.199.900",
+        "precio_formateado": "$1.099.900",
         "tienda": "Falabella",
         "enlace": "https://www.falabella.com.co/falabella-co/product/73568537/tv-qled-50-hisense-fhd-50q4sv"
       },
@@ -215,11 +195,11 @@
         "marca": "Samsung",
         "pulgadas": "50\"",
         "pulgadas_num": 50,
-        "tecnologia": "Mini LED",
-        "precio_final": 1549900,
-        "precio_formateado": "$1.549.900",
-        "titulo": "Televisor 50 Pulgadas Mini Led + Barra de Sonido Hw-b400f FUN50M75HAKXZ",
-        "enlace": "https://www.falabella.com.co/falabella-co/product/155772393/televisor-50-pulgadas-mini-led-barra-de-sonido-hw-b400f-samsung-f-un50m75hakxz"
+        "tecnologia": "Mini LED, 4K UHD, Smart TV",
+        "precio_final": 1595500,
+        "precio_formateado": "$1.595.500",
+        "titulo": "Televisor Smart tv 50 Pulgadas 4k Mini LED M60H Vision IA",
+        "enlace": "https://www.falabella.com.co/falabella-co/product/158432045/televisor-samsung-smart-tv-50-pulgadas-4k-mini-led-m60h-vision-ia"
       },
       "lg": {
         "tienda": "Falabella",
@@ -238,8 +218,8 @@
         "pulgadas": "50\"",
         "pulgadas_num": 50,
         "tecnologia": "QLED, Full HD",
-        "precio_final": 1199900,
-        "precio_formateado": "$1.199.900",
+        "precio_final": 1099900,
+        "precio_formateado": "$1.099.900",
         "titulo": "Televisor | 50 Pulgadas | Hi-QLED FHD | 50Q4SV",
         "enlace": "https://www.falabella.com.co/falabella-co/product/73568537/tv-qled-50-hisense-fhd-50q4sv"
       }
@@ -249,9 +229,9 @@
       "pulgadas_num": 55,
       "ganador": {
         "marca": "Samsung",
-        "precio_formateado": "$1.499.900",
+        "precio_formateado": "$1.599.900",
         "tienda": "Falabella",
-        "enlace": "https://www.falabella.com.co/falabella-co/product/155772424/televisor-55-pulgadas-uhd-un55u8000hkxzl-samsung"
+        "enlace": "https://www.falabella.com.co/falabella-co/product/73658705/tv-55-samsungung-uhd-55u8000hkxzl"
       },
       "samsung": {
         "tienda": "Falabella",
@@ -259,10 +239,10 @@
         "pulgadas": "55\"",
         "pulgadas_num": 55,
         "tecnologia": "4K UHD",
-        "precio_final": 1499900,
-        "precio_formateado": "$1.499.900",
-        "titulo": "Televisor 55 Pulgadas Uhd Un55u8000hkxzl",
-        "enlace": "https://www.falabella.com.co/falabella-co/product/155772424/televisor-55-pulgadas-uhd-un55u8000hkxzl-samsung"
+        "precio_final": 1599900,
+        "precio_formateado": "$1.599.900",
+        "titulo": "Televisor I 55 Pulgadas I 4K I Uhd I Un55U8000Hkxzl",
+        "enlace": "https://www.falabella.com.co/falabella-co/product/73658705/tv-55-samsungung-uhd-55u8000hkxzl"
       },
       "lg": {
         "tienda": "Falabella",
@@ -302,10 +282,10 @@
         "pulgadas": "58\"",
         "pulgadas_num": 58,
         "tecnologia": "LED, 4K UHD, Smart TV",
-        "precio_final": 1859000,
-        "precio_formateado": "$1.859.000",
-        "titulo": "Televisor 58 pulgadas LED Uhd4K Smart TV UN58U8000HKXZL",
-        "enlace": "https://www.falabella.com.co/falabella-co/product/157739281/televisor-samsung-58-pulgadas-led-uhd4k-smart-tv-un58u8000hkxzl"
+        "precio_final": 1799000,
+        "precio_formateado": "$1.799.000",
+        "titulo": "Televisor 58 pulgadas LED Uhd4K Smart TV UN58U8000FKXZL",
+        "enlace": "https://www.falabella.com.co/falabella-co/product/138484978/televisor-samsung-58-pulgadas-led-uhd4k-smart-tv-un58u8000fkxzl"
       },
       "lg": {
         "tienda": "Falabella",
