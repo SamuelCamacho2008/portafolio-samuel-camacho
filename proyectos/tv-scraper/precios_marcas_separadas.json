@@ -1,6 +1,6 @@
 {
-  "fecha_verificacion": "21 de diciembre de 2026, 08:05 PM",
-  "timestamp_iso": "2026-12-21T20:05:25.420951",
+  "fecha_verificacion": "22 de diciembre de 2026, 05:53 PM",
+  "timestamp_iso": "2026-12-22T17:53:20.664811",
   "marcas": {
     "Samsung": {
       "43": {
@@ -19,11 +19,11 @@
         "marca": "Samsung",
         "pulgadas": "50\"",
         "pulgadas_num": 50,
-        "tecnologia": "Mini LED, 4K UHD, Smart TV",
-        "precio_final": 1595500,
-        "precio_formateado": "$1.595.500",
-        "titulo": "Televisor Smart tv 50 Pulgadas 4k Mini LED M60H Vision IA",
-        "enlace": "https://www.falabella.com.co/falabella-co/product/158432045/televisor-samsung-smart-tv-50-pulgadas-4k-mini-led-m60h-vision-ia"
+        "tecnologia": "Crystal UHD, 4K UHD, Smart TV",
+        "precio_final": 1534900,
+        "precio_formateado": "$1.534.900",
+        "titulo": "Televisor Smart 50” Crystal Uhd 4k U8200",
+        "enlace": "https://www.falabella.com.co/falabella-co/product/158032002/televisor-smart-samsung-50-crystal-uhd-4k-u8200"
       },
       "55": {
         "tienda": "Falabella",
@@ -101,11 +101,11 @@
         "marca": "LG",
         "pulgadas": "65\"",
         "pulgadas_num": 65,
-        "tecnologia": "4K UHD, Smart TV",
+        "tecnologia": "LED, 4K UHD, Smart TV",
         "precio_final": 2294900,
         "precio_formateado": "$2.294.900",
-        "titulo": "Televisor 65\" Smart tv 4k UHD AI Thinq Incluye Control Magic",
-        "enlace": "https://www.falabella.com.co/falabella-co/product/133248125/Televisor-lg-65-smart-tv-4k-uhd-ai-thinq-incluye-control-magic"
+        "titulo": "Televisor 65\"4k Uhd Led Smart Tv 65ur8750 Negro",
+        "enlace": "https://www.falabella.com.co/falabella-co/product/137278644/televisor-lg-65-4k-uhd-led-smart-tv-65ur8750-negro"
       }
     },
     "Hisense": {
@@ -115,11 +115,11 @@
         "marca": "Hisense",
         "pulgadas": "50\"",
         "pulgadas_num": 50,
-        "tecnologia": "QLED, Full HD",
-        "precio_final": 1099900,
-        "precio_formateado": "$1.099.900",
-        "titulo": "Televisor | 50 Pulgadas | Hi-QLED FHD | 50Q4SV",
-        "enlace": "https://www.falabella.com.co/falabella-co/product/73568537/tv-qled-50-hisense-fhd-50q4sv"
+        "tecnologia": "QLED, Full HD, Smart TV",
+        "precio_final": 1079900,
+        "precio_formateado": "$1.079.900",
+        "titulo": "Televisor 50” QLED FHD Smart TV – 50Q4SV",
+        "enlace": "https://www.falabella.com.co/falabella-co/product/157401365/televisor-hisense-43-pulgadas-qled-fhd-smart-tv-43q4sv"
       },
       "55": {
         "tienda": "Falabella",
@@ -186,20 +186,20 @@
       "pulgadas_num": 50,
       "ganador": {
         "marca": "Hisense",
-        "precio_formateado": "$1.099.900",
+        "precio_formateado": "$1.079.900",
         "tienda": "Falabella",
-        "enlace": "https://www.falabella.com.co/falabella-co/product/73568537/tv-qled-50-hisense-fhd-50q4sv"
+        "enlace": "https://www.falabella.com.co/falabella-co/product/157401365/televisor-hisense-43-pulgadas-qled-fhd-smart-tv-43q4sv"
       },
       "samsung": {
         "tienda": "Falabella",
         "marca": "Samsung",
         "pulgadas": "50\"",
         "pulgadas_num": 50,
-        "tecnologia": "Mini LED, 4K UHD, Smart TV",
-        "precio_final": 1595500,
-        "precio_formateado": "$1.595.500",
-        "titulo": "Televisor Smart tv 50 Pulgadas 4k Mini LED M60H Vision IA",
-        "enlace": "https://www.falabella.com.co/falabella-co/product/158432045/televisor-samsung-smart-tv-50-pulgadas-4k-mini-led-m60h-vision-ia"
+        "tecnologia": "Crystal UHD, 4K UHD, Smart TV",
+        "precio_final": 1534900,
+        "precio_formateado": "$1.534.900",
+        "titulo": "Televisor Smart 50” Crystal Uhd 4k U8200",
+        "enlace": "https://www.falabella.com.co/falabella-co/product/158032002/televisor-smart-samsung-50-crystal-uhd-4k-u8200"
       },
       "lg": {
         "tienda": "Falabella",
@@ -217,11 +217,11 @@
         "marca": "Hisense",
         "pulgadas": "50\"",
         "pulgadas_num": 50,
-        "tecnologia": "QLED, Full HD",
-        "precio_final": 1099900,
-        "precio_formateado": "$1.099.900",
-        "titulo": "Televisor | 50 Pulgadas | Hi-QLED FHD | 50Q4SV",
-        "enlace": "https://www.falabella.com.co/falabella-co/product/73568537/tv-qled-50-hisense-fhd-50q4sv"
+        "tecnologia": "QLED, Full HD, Smart TV",
+        "precio_final": 1079900,
+        "precio_formateado": "$1.079.900",
+        "titulo": "Televisor 50” QLED FHD Smart TV – 50Q4SV",
+        "enlace": "https://www.falabella.com.co/falabella-co/product/157401365/televisor-hisense-43-pulgadas-qled-fhd-smart-tv-43q4sv"
       }
     },
     {
@@ -328,11 +328,11 @@
         "marca": "LG",
         "pulgadas": "65\"",
         "pulgadas_num": 65,
-        "tecnologia": "4K UHD, Smart TV",
+        "tecnologia": "LED, 4K UHD, Smart TV",
         "precio_final": 2294900,
         "precio_formateado": "$2.294.900",
-        "titulo": "Televisor 65\" Smart tv 4k UHD AI Thinq Incluye Control Magic",
-        "enlace": "https://www.falabella.com.co/falabella-co/product/133248125/Televisor-lg-65-smart-tv-4k-uhd-ai-thinq-incluye-control-magic"
+        "titulo": "Televisor 65\"4k Uhd Led Smart Tv 65ur8750 Negro",
+        "enlace": "https://www.falabella.com.co/falabella-co/product/137278644/televisor-lg-65-4k-uhd-led-smart-tv-65ur8750-negro"
       },
       "hisense": {
         "tienda": "Falabella",
