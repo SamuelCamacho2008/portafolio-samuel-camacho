@@ -1,6 +1,6 @@
 {
-  "fecha_verificacion": "22 de diciembre de 2026, 05:53 PM",
-  "timestamp_iso": "2026-12-22T17:53:20.664811",
+  "fecha_verificacion": "23 de diciembre de 2026, 05:45 PM",
+  "timestamp_iso": "2026-12-23T17:45:25.602319",
   "marcas": {
     "Samsung": {
       "43": {
@@ -109,7 +109,17 @@
       }
     },
     "Hisense": {
-      "43": null,
+      "43": {
+        "tienda": "Falabella",
+        "marca": "Hisense",
+        "pulgadas": "43\"",
+        "pulgadas_num": 43,
+        "tecnologia": "QLED, Full HD",
+        "precio_final": 799900,
+        "precio_formateado": "$799.900",
+        "titulo": "Televisor | 43 Pulgadas | Hi-QLED FHD | 43Q4SV",
+        "enlace": "https://www.falabella.com.co/falabella-co/product/73568536/tv-qled-43-hisense-fhd-43q4sv"
+      },
       "50": {
         "tienda": "Falabella",
         "marca": "Hisense",
@@ -152,10 +162,10 @@
       "pulgadas": "43\"",
       "pulgadas_num": 43,
       "ganador": {
-        "marca": "LG",
-        "precio_formateado": "$1.129.900",
+        "marca": "Hisense",
+        "precio_formateado": "$799.900",
         "tienda": "Falabella",
-        "enlace": "https://www.falabella.com.co/falabella-co/product/159983401/televisor-lg-43-led-full-hd-smart-tv-con-ia-43lb6500psb"
+        "enlace": "https://www.falabella.com.co/falabella-co/product/73568536/tv-qled-43-hisense-fhd-43q4sv"
       },
       "samsung": {
         "tienda": "Falabella",
@@ -179,7 +189,17 @@
         "titulo": "Televisor 43\" LED Full HD Smart TV con IA 43LB6500PSB",
         "enlace": "https://www.falabella.com.co/falabella-co/product/159983401/televisor-lg-43-led-full-hd-smart-tv-con-ia-43lb6500psb"
       },
-      "hisense": null
+      "hisense": {
+        "tienda": "Falabella",
+        "marca": "Hisense",
+        "pulgadas": "43\"",
+        "pulgadas_num": 43,
+        "tecnologia": "QLED, Full HD",
+        "precio_final": 799900,
+        "precio_formateado": "$799.900",
+        "titulo": "Televisor | 43 Pulgadas | Hi-QLED FHD | 43Q4SV",
+        "enlace": "https://www.falabella.com.co/falabella-co/product/73568536/tv-qled-43-hisense-fhd-43q4sv"
+      }
     },
     {
       "pulgadas": "50\"",
