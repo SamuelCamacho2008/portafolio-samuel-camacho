@@ -1,10 +1,20 @@
 {
-  "fecha_verificacion": "23 de diciembre de 2026, 05:42 PM",
-  "timestamp_iso": "2026-12-23T17:42:20.139933",
+  "fecha_verificacion": "24 de diciembre de 2026, 05:31 PM",
+  "timestamp_iso": "2026-12-24T17:31:11.968605",
   "tiendas": {
     "exito": {
       "43": null,
-      "50": null,
+      "50": {
+        "tienda": "Éxito",
+        "marca": "LG",
+        "pulgadas": "50\"",
+        "pulgadas_num": 50,
+        "tecnologia": "LED, 4K UHD, Smart TV",
+        "precio_final": 1399900,
+        "precio_formateado": "$1.399.900",
+        "titulo": "Televisor LG 50 pulgadas LED Uhd4K Smart TV 50UA7300PSB",
+        "enlace": "https://www.exito.com/televisor-lg-50-pulgadas-led-uhd-4k-smart-tv-50ua7300psbawcq-3213213/p"
+      },
       "55": null,
       "58": null,
       "60": null,
@@ -16,11 +26,11 @@
         "marca": "LG",
         "pulgadas": "43\"",
         "pulgadas_num": 43,
-        "tecnologia": "NanoCell, 4K UHD, Smart TV",
-        "precio_final": 1349900,
-        "precio_formateado": "$1.349.900",
-        "titulo": "Televisor 43 Pulgadas Nano Uhd 4k Smart Tv",
-        "enlace": "https://www.falabella.com.co/falabella-co/product/156672820/televisor-lg-43-pulgadas-nano-uhd-4k-smart-tv"
+        "tecnologia": "Full HD, Smart TV",
+        "precio_final": 1079900,
+        "precio_formateado": "$1.079.900",
+        "titulo": "Televisor 43 Pulgadas Smart Tv Full HD 43LM.",
+        "enlace": "https://www.falabella.com.co/falabella-co/product/123353184/Televisor-LG-43-Pulgadas-Smart-Tv-Full-HD-43LM"
       },
       "50": {
         "tienda": "Falabella",
@@ -58,14 +68,14 @@
       "60": null,
       "65": {
         "tienda": "Falabella",
-        "marca": "Samsung",
+        "marca": "LG",
         "pulgadas": "65\"",
         "pulgadas_num": 65,
-        "tecnologia": "Smart TV",
-        "precio_final": 2069900,
-        "precio_formateado": "$2.069.900",
-        "titulo": "Televisor 65 PULGADAS UN65U8500HKXZL",
-        "enlace": "https://www.falabella.com.co/falabella-co/product/156470001/televisor-samsung-65-pulgadas-un65u8500hkxzl"
+        "tecnologia": "NanoCell, 4K UHD, Smart TV, webOS",
+        "precio_final": 2304900,
+        "precio_formateado": "$2.304.900",
+        "titulo": "Televisor 65\" Pulgadas NanoCell 4K UHD Smart TV WebOS con IA y Magic Remote 65NU85",
+        "enlace": "https://www.falabella.com.co/falabella-co/product/159786526/televisor-lg-65-pulgadas-nanocell-4k-uhd-smart-tv-webos-con-ia-y-magic-remote-65nu85"
       }
     },
     "jumbo": {
@@ -77,43 +87,43 @@
         "tecnologia": "NanoCell, 4K UHD, Smart TV",
         "precio_final": 1199900,
         "precio_formateado": "$1.199.900",
-        "titulo": "Smart TV UHD Nano 4K 43\" Pulgadas LG 43NU800BPSC",
+        "titulo": "Smart TV UHD Nano 4K 43\" Pulgadas LG 43NU800BPSC Smart TV UHD Nano 4K 43\" LG 43NU800BPSC",
         "enlace": "https://www.jumbocolombia.com/smart-tv-uhd-nano-4k-43-pulgadas-lg-43nu800bpsc-3748579/p"
       },
       "50": {
         "tienda": "Jumbo",
-        "marca": "LG",
+        "marca": "Samsung",
         "pulgadas": "50\"",
         "pulgadas_num": 50,
-        "tecnologia": "NanoCell, 4K UHD, Smart TV",
-        "precio_final": 1599900,
-        "precio_formateado": "$1.599.900",
-        "titulo": "Smart TV Nano UHD 4K 50\" Pulgadas LG 50NU855BPSA Smart TV Nano UHD 4K 50\" LG 50NU855BPSA",
-        "enlace": "https://www.jumbocolombia.com/smart-tv-nano-uhd-4k-50-lg-50nu855bpsa-438714/p"
+        "tecnologia": "Mini LED, Smart TV",
+        "precio_final": 1399900,
+        "precio_formateado": "$1.399.900",
+        "titulo": "Televisor Samsung 50 Pulgadas Mini LED Smart TV UN50M60HAKXZL",
+        "enlace": "https://www.jumbocolombia.com/televisor-samsung-50-pulgadas-mini-led-smart-tv-un50m60hakxzl-468704/p"
       },
       "55": {
         "tienda": "Jumbo",
-        "marca": "LG",
+        "marca": "Samsung",
         "pulgadas": "55\"",
         "pulgadas_num": 55,
-        "tecnologia": "QNED, 4K UHD, Smart TV",
-        "precio_final": 1849900,
-        "precio_formateado": "$1.849.900",
-        "titulo": "Smart TV Qned 4K UHD Miniled 55 Pulgadas LG 55QNED74BSA",
-        "enlace": "https://www.jumbocolombia.com/smart-tv%C2%A0qned%C2%A04k-uhd-miniled-55-pulgadas-lg-55qned74bsa-448658/p"
+        "tecnologia": "LED, 4K UHD, Smart TV",
+        "precio_final": 1649900,
+        "precio_formateado": "$1.649.900",
+        "titulo": "Televisor Samsung 55'' Pulgadas LED UHD 4K Smart TV UN55U8000HKXZL Televisor Samsung 55'' LED UHD 4K Smart TV UN55U8000HKXZL",
+        "enlace": "https://www.jumbocolombia.com/televisor-samsung-55-pulgadas-led-uhd-4k-smart-tv-un55u8000hkxzl-3749779/p"
       },
       "58": null,
       "60": null,
       "65": {
         "tienda": "Jumbo",
-        "marca": "LG",
+        "marca": "Samsung",
         "pulgadas": "65\"",
         "pulgadas_num": 65,
-        "tecnologia": "NanoCell, 4K UHD, Smart TV",
+        "tecnologia": "LED, 4K UHD, Smart TV",
         "precio_final": 2199900,
         "precio_formateado": "$2.199.900",
-        "titulo": "Smart TV 4K Ultra HD Nano 65\" Pulgadas LG 65NU850BPSA",
-        "enlace": "https://www.jumbocolombia.com/smart-tv-4k-ultra-hd-nano-65-pulgadas-lg-65nu850bpsa-3745300/p"
+        "titulo": "Televisor Samsung 65'' Pulgadas LED UHD 4K Smart TV UN65U8000HKXZL Televisor Samsung 65'' LED UHD 4K Smart TV UN65U8000HKXZL",
+        "enlace": "https://www.jumbocolombia.com/televisor-samsung-65-pulgadas-led-uhd-4k-smart-tv-un65u8000hkxzl-3749771/p"
       }
     }
   },
@@ -122,11 +132,11 @@
       "pulgadas": "43\"",
       "pulgadas_num": 43,
       "ganador": {
-        "tienda": "Jumbo",
-        "precio": 1199900,
-        "precio_formateado": "$1.199.900",
+        "tienda": "Falabella",
+        "precio": 1079900,
+        "precio_formateado": "$1.079.900",
         "marca": "LG",
-        "enlace": "https://www.jumbocolombia.com/smart-tv-uhd-nano-4k-43-pulgadas-lg-43nu800bpsc-3748579/p"
+        "enlace": "https://www.falabella.com.co/falabella-co/product/123353184/Televisor-LG-43-Pulgadas-Smart-Tv-Full-HD-43LM"
       },
       "exito": null,
       "falabella": {
@@ -134,11 +144,11 @@
         "marca": "LG",
         "pulgadas": "43\"",
         "pulgadas_num": 43,
-        "tecnologia": "NanoCell, 4K UHD, Smart TV",
-        "precio_final": 1349900,
-        "precio_formateado": "$1.349.900",
-        "titulo": "Televisor 43 Pulgadas Nano Uhd 4k Smart Tv",
-        "enlace": "https://www.falabella.com.co/falabella-co/product/156672820/televisor-lg-43-pulgadas-nano-uhd-4k-smart-tv"
+        "tecnologia": "Full HD, Smart TV",
+        "precio_final": 1079900,
+        "precio_formateado": "$1.079.900",
+        "titulo": "Televisor 43 Pulgadas Smart Tv Full HD 43LM.",
+        "enlace": "https://www.falabella.com.co/falabella-co/product/123353184/Televisor-LG-43-Pulgadas-Smart-Tv-Full-HD-43LM"
       },
       "jumbo": {
         "tienda": "Jumbo",
@@ -148,7 +158,7 @@
         "tecnologia": "NanoCell, 4K UHD, Smart TV",
         "precio_final": 1199900,
         "precio_formateado": "$1.199.900",
-        "titulo": "Smart TV UHD Nano 4K 43\" Pulgadas LG 43NU800BPSC",
+        "titulo": "Smart TV UHD Nano 4K 43\" Pulgadas LG 43NU800BPSC Smart TV UHD Nano 4K 43\" LG 43NU800BPSC",
         "enlace": "https://www.jumbocolombia.com/smart-tv-uhd-nano-4k-43-pulgadas-lg-43nu800bpsc-3748579/p"
       }
     },
@@ -156,13 +166,23 @@
       "pulgadas": "50\"",
       "pulgadas_num": 50,
       "ganador": {
-        "tienda": "Falabella",
-        "precio": 1434900,
-        "precio_formateado": "$1.434.900",
+        "tienda": "Éxito",
+        "precio": 1399900,
+        "precio_formateado": "$1.399.900",
         "marca": "LG",
-        "enlace": "https://www.falabella.com.co/falabella-co/product/159786537/televisor-lg-50-pulgadas-nanocell-4k-uhd-smart-tv-webos-con-ia-y-magic-remote-50nu85"
+        "enlace": "https://www.exito.com/televisor-lg-50-pulgadas-led-uhd-4k-smart-tv-50ua7300psbawcq-3213213/p"
       },
-      "exito": null,
+      "exito": {
+        "tienda": "Éxito",
+        "marca": "LG",
+        "pulgadas": "50\"",
+        "pulgadas_num": 50,
+        "tecnologia": "LED, 4K UHD, Smart TV",
+        "precio_final": 1399900,
+        "precio_formateado": "$1.399.900",
+        "titulo": "Televisor LG 50 pulgadas LED Uhd4K Smart TV 50UA7300PSB",
+        "enlace": "https://www.exito.com/televisor-lg-50-pulgadas-led-uhd-4k-smart-tv-50ua7300psbawcq-3213213/p"
+      },
       "falabella": {
         "tienda": "Falabella",
         "marca": "LG",
@@ -176,14 +196,14 @@
       },
       "jumbo": {
         "tienda": "Jumbo",
-        "marca": "LG",
+        "marca": "Samsung",
         "pulgadas": "50\"",
         "pulgadas_num": 50,
-        "tecnologia": "NanoCell, 4K UHD, Smart TV",
-        "precio_final": 1599900,
-        "precio_formateado": "$1.599.900",
-        "titulo": "Smart TV Nano UHD 4K 50\" Pulgadas LG 50NU855BPSA Smart TV Nano UHD 4K 50\" LG 50NU855BPSA",
-        "enlace": "https://www.jumbocolombia.com/smart-tv-nano-uhd-4k-50-lg-50nu855bpsa-438714/p"
+        "tecnologia": "Mini LED, Smart TV",
+        "precio_final": 1399900,
+        "precio_formateado": "$1.399.900",
+        "titulo": "Televisor Samsung 50 Pulgadas Mini LED Smart TV UN50M60HAKXZL",
+        "enlace": "https://www.jumbocolombia.com/televisor-samsung-50-pulgadas-mini-led-smart-tv-un50m60hakxzl-468704/p"
       }
     },
     {
@@ -210,14 +230,14 @@
       },
       "jumbo": {
         "tienda": "Jumbo",
-        "marca": "LG",
+        "marca": "Samsung",
         "pulgadas": "55\"",
         "pulgadas_num": 55,
-        "tecnologia": "QNED, 4K UHD, Smart TV",
-        "precio_final": 1849900,
-        "precio_formateado": "$1.849.900",
-        "titulo": "Smart TV Qned 4K UHD Miniled 55 Pulgadas LG 55QNED74BSA",
-        "enlace": "https://www.jumbocolombia.com/smart-tv%C2%A0qned%C2%A04k-uhd-miniled-55-pulgadas-lg-55qned74bsa-448658/p"
+        "tecnologia": "LED, 4K UHD, Smart TV",
+        "precio_final": 1649900,
+        "precio_formateado": "$1.649.900",
+        "titulo": "Televisor Samsung 55'' Pulgadas LED UHD 4K Smart TV UN55U8000HKXZL Televisor Samsung 55'' LED UHD 4K Smart TV UN55U8000HKXZL",
+        "enlace": "https://www.jumbocolombia.com/televisor-samsung-55-pulgadas-led-uhd-4k-smart-tv-un55u8000hkxzl-3749779/p"
       }
     },
     {
@@ -262,34 +282,34 @@
       "pulgadas": "65\"",
       "pulgadas_num": 65,
       "ganador": {
-        "tienda": "Falabella",
-        "precio": 2069900,
-        "precio_formateado": "$2.069.900",
+        "tienda": "Jumbo",
+        "precio": 2199900,
+        "precio_formateado": "$2.199.900",
         "marca": "Samsung",
-        "enlace": "https://www.falabella.com.co/falabella-co/product/156470001/televisor-samsung-65-pulgadas-un65u8500hkxzl"
+        "enlace": "https://www.jumbocolombia.com/televisor-samsung-65-pulgadas-led-uhd-4k-smart-tv-un65u8000hkxzl-3749771/p"
       },
       "exito": null,
       "falabella": {
         "tienda": "Falabella",
-        "marca": "Samsung",
-        "pulgadas": "65\"",
-        "pulgadas_num": 65,
-        "tecnologia": "Smart TV",
-        "precio_final": 2069900,
-        "precio_formateado": "$2.069.900",
-        "titulo": "Televisor 65 PULGADAS UN65U8500HKXZL",
-        "enlace": "https://www.falabella.com.co/falabella-co/product/156470001/televisor-samsung-65-pulgadas-un65u8500hkxzl"
-      },
-      "jumbo": {
-        "tienda": "Jumbo",
         "marca": "LG",
         "pulgadas": "65\"",
         "pulgadas_num": 65,
-        "tecnologia": "NanoCell, 4K UHD, Smart TV",
+        "tecnologia": "NanoCell, 4K UHD, Smart TV, webOS",
+        "precio_final": 2304900,
+        "precio_formateado": "$2.304.900",
+        "titulo": "Televisor 65\" Pulgadas NanoCell 4K UHD Smart TV WebOS con IA y Magic Remote 65NU85",
+        "enlace": "https://www.falabella.com.co/falabella-co/product/159786526/televisor-lg-65-pulgadas-nanocell-4k-uhd-smart-tv-webos-con-ia-y-magic-remote-65nu85"
+      },
+      "jumbo": {
+        "tienda": "Jumbo",
+        "marca": "Samsung",
+        "pulgadas": "65\"",
+        "pulgadas_num": 65,
+        "tecnologia": "LED, 4K UHD, Smart TV",
         "precio_final": 2199900,
         "precio_formateado": "$2.199.900",
-        "titulo": "Smart TV 4K Ultra HD Nano 65\" Pulgadas LG 65NU850BPSA",
-        "enlace": "https://www.jumbocolombia.com/smart-tv-4k-ultra-hd-nano-65-pulgadas-lg-65nu850bpsa-3745300/p"
+        "titulo": "Televisor Samsung 65'' Pulgadas LED UHD 4K Smart TV UN65U8000HKXZL Televisor Samsung 65'' LED UHD 4K Smart TV UN65U8000HKXZL",
+        "enlace": "https://www.jumbocolombia.com/televisor-samsung-65-pulgadas-led-uhd-4k-smart-tv-un65u8000hkxzl-3749771/p"
       }
     }
   ]

@@ -1,6 +1,6 @@
 {
-  "fecha_verificacion": "23 de diciembre de 2026, 05:45 PM",
-  "timestamp_iso": "2026-12-23T17:45:25.602319",
+  "fecha_verificacion": "24 de diciembre de 2026, 05:34 PM",
+  "timestamp_iso": "2026-12-24T17:34:21.460545",
   "marcas": {
     "Samsung": {
       "43": {
@@ -56,11 +56,11 @@
         "marca": "LG",
         "pulgadas": "43\"",
         "pulgadas_num": 43,
-        "tecnologia": "LED, Full HD, Smart TV",
-        "precio_final": 1129900,
-        "precio_formateado": "$1.129.900",
-        "titulo": "Televisor 43\" LED Full HD Smart TV con IA 43LB6500PSB",
-        "enlace": "https://www.falabella.com.co/falabella-co/product/159983401/televisor-lg-43-led-full-hd-smart-tv-con-ia-43lb6500psb"
+        "tecnologia": "Full HD, Smart TV",
+        "precio_final": 1079900,
+        "precio_formateado": "$1.079.900",
+        "titulo": "Televisor 43 Pulgadas Smart Tv Full HD 43LM.",
+        "enlace": "https://www.falabella.com.co/falabella-co/product/123353184/Televisor-LG-43-Pulgadas-Smart-Tv-Full-HD-43LM"
       },
       "50": {
         "tienda": "Falabella",
@@ -183,11 +183,11 @@
         "marca": "LG",
         "pulgadas": "43\"",
         "pulgadas_num": 43,
-        "tecnologia": "LED, Full HD, Smart TV",
-        "precio_final": 1129900,
-        "precio_formateado": "$1.129.900",
-        "titulo": "Televisor 43\" LED Full HD Smart TV con IA 43LB6500PSB",
-        "enlace": "https://www.falabella.com.co/falabella-co/product/159983401/televisor-lg-43-led-full-hd-smart-tv-con-ia-43lb6500psb"
+        "tecnologia": "Full HD, Smart TV",
+        "precio_final": 1079900,
+        "precio_formateado": "$1.079.900",
+        "titulo": "Televisor 43 Pulgadas Smart Tv Full HD 43LM.",
+        "enlace": "https://www.falabella.com.co/falabella-co/product/123353184/Televisor-LG-43-Pulgadas-Smart-Tv-Full-HD-43LM"
       },
       "hisense": {
         "tienda": "Falabella",
