@@ -1,6 +1,6 @@
 {
-  "fecha_verificacion": "25 de diciembre de 2026, 05:32 PM",
-  "timestamp_iso": "2026-12-25T17:32:19.391051",
+  "fecha_verificacion": "26 de diciembre de 2026, 04:48 PM",
+  "timestamp_iso": "2026-12-26T16:48:53.363691",
   "marcas": {
     "Samsung": {
       "43": {
@@ -15,15 +15,15 @@
         "enlace": "https://www.falabella.com.co/falabella-co/product/155430462/televisor-samsung-smart-tv-qled-43-pulgadas-q7fa-4k-vision-ai"
       },
       "50": {
-        "tienda": "Éxito",
+        "tienda": "Falabella",
         "marca": "Samsung",
         "pulgadas": "50\"",
         "pulgadas_num": 50,
-        "tecnologia": "LED, 4K UHD, Smart TV",
-        "precio_final": 1494137,
-        "precio_formateado": "$1.494.137",
-        "titulo": "Televisor SAMSUNG 50 pulgadas LED Uhd4K Smart TV UN50CU7000KXZL",
-        "enlace": "https://www.exito.com/televisor-samsung-50-pulgadas-led-uhd-4k-smart-tv-un50cu7000kxzl-3133163/p"
+        "tecnologia": "Crystal UHD, 4K UHD, Smart TV",
+        "precio_final": 1534900,
+        "precio_formateado": "$1.534.900",
+        "titulo": "Televisor Smart 50” Crystal Uhd 4k U8200",
+        "enlace": "https://www.falabella.com.co/falabella-co/product/158032002/televisor-smart-samsung-50-crystal-uhd-4k-u8200"
       },
       "55": {
         "tienda": "Falabella",
@@ -41,11 +41,11 @@
         "marca": "Samsung",
         "pulgadas": "58\"",
         "pulgadas_num": 58,
-        "tecnologia": "LED, 4K UHD, Smart TV",
-        "precio_final": 1799000,
-        "precio_formateado": "$1.799.000",
-        "titulo": "Televisor 58 pulgadas LED Uhd4K Smart TV UN58U8000FKXZL",
-        "enlace": "https://www.falabella.com.co/falabella-co/product/138484978/televisor-samsung-58-pulgadas-led-uhd4k-smart-tv-un58u8000fkxzl"
+        "tecnologia": "Crystal UHD, 4K UHD, Smart TV",
+        "precio_final": 1985990,
+        "precio_formateado": "$1.985.990",
+        "titulo": "TELEVISOR 58 Pulgadas UN58U8000F 4K UHD LED Crystal Smart TV Vision IA",
+        "enlace": "https://www.falabella.com.co/falabella-co/product/151669882/televisor-samsung-58-pulgadas-un58u8000f-4k-uhd-led-crystal-smart-tv-vision-ia"
       },
       "60": null,
       "65": null
@@ -63,15 +63,15 @@
         "enlace": "https://www.falabella.com.co/falabella-co/product/123353184/Televisor-LG-43-Pulgadas-Smart-Tv-Full-HD-43LM"
       },
       "50": {
-        "tienda": "Éxito",
+        "tienda": "Falabella",
         "marca": "LG",
         "pulgadas": "50\"",
         "pulgadas_num": 50,
-        "tecnologia": "LED, 4K UHD, Smart TV",
-        "precio_final": 1399900,
-        "precio_formateado": "$1.399.900",
-        "titulo": "Televisor LG 50 pulgadas LED Uhd4K Smart TV 50UA7300PSB",
-        "enlace": "https://www.exito.com/televisor-lg-50-pulgadas-led-uhd-4k-smart-tv-50ua7300psbawcq-3213213/p"
+        "tecnologia": "NanoCell, 4K UHD, webOS",
+        "precio_final": 1434900,
+        "precio_formateado": "$1.434.900",
+        "titulo": "Televisor 50\" Pulgadas NanoCell 4K UHD Smart TV WebOS con IA y Magic Remote 50NU85",
+        "enlace": "https://www.falabella.com.co/falabella-co/product/159786537/televisor-lg-50-pulgadas-nanocell-4k-uhd-smart-tv-webos-con-ia-y-magic-remote-50nu85"
       },
       "55": {
         "tienda": "Falabella",
@@ -211,26 +211,26 @@
         "enlace": "https://www.falabella.com.co/falabella-co/product/157401365/televisor-hisense-43-pulgadas-qled-fhd-smart-tv-43q4sv"
       },
       "samsung": {
-        "tienda": "Éxito",
+        "tienda": "Falabella",
         "marca": "Samsung",
         "pulgadas": "50\"",
         "pulgadas_num": 50,
-        "tecnologia": "LED, 4K UHD, Smart TV",
-        "precio_final": 1494137,
-        "precio_formateado": "$1.494.137",
-        "titulo": "Televisor SAMSUNG 50 pulgadas LED Uhd4K Smart TV UN50CU7000KXZL",
-        "enlace": "https://www.exito.com/televisor-samsung-50-pulgadas-led-uhd-4k-smart-tv-un50cu7000kxzl-3133163/p"
+        "tecnologia": "Crystal UHD, 4K UHD, Smart TV",
+        "precio_final": 1534900,
+        "precio_formateado": "$1.534.900",
+        "titulo": "Televisor Smart 50” Crystal Uhd 4k U8200",
+        "enlace": "https://www.falabella.com.co/falabella-co/product/158032002/televisor-smart-samsung-50-crystal-uhd-4k-u8200"
       },
       "lg": {
-        "tienda": "Éxito",
+        "tienda": "Falabella",
         "marca": "LG",
         "pulgadas": "50\"",
         "pulgadas_num": 50,
-        "tecnologia": "LED, 4K UHD, Smart TV",
-        "precio_final": 1399900,
-        "precio_formateado": "$1.399.900",
-        "titulo": "Televisor LG 50 pulgadas LED Uhd4K Smart TV 50UA7300PSB",
-        "enlace": "https://www.exito.com/televisor-lg-50-pulgadas-led-uhd-4k-smart-tv-50ua7300psbawcq-3213213/p"
+        "tecnologia": "NanoCell, 4K UHD, webOS",
+        "precio_final": 1434900,
+        "precio_formateado": "$1.434.900",
+        "titulo": "Televisor 50\" Pulgadas NanoCell 4K UHD Smart TV WebOS con IA y Magic Remote 50NU85",
+        "enlace": "https://www.falabella.com.co/falabella-co/product/159786537/televisor-lg-50-pulgadas-nanocell-4k-uhd-smart-tv-webos-con-ia-y-magic-remote-50nu85"
       },
       "hisense": {
         "tienda": "Falabella",
@@ -301,11 +301,11 @@
         "marca": "Samsung",
         "pulgadas": "58\"",
         "pulgadas_num": 58,
-        "tecnologia": "LED, 4K UHD, Smart TV",
-        "precio_final": 1799000,
-        "precio_formateado": "$1.799.000",
-        "titulo": "Televisor 58 pulgadas LED Uhd4K Smart TV UN58U8000FKXZL",
-        "enlace": "https://www.falabella.com.co/falabella-co/product/138484978/televisor-samsung-58-pulgadas-led-uhd4k-smart-tv-un58u8000fkxzl"
+        "tecnologia": "Crystal UHD, 4K UHD, Smart TV",
+        "precio_final": 1985990,
+        "precio_formateado": "$1.985.990",
+        "titulo": "TELEVISOR 58 Pulgadas UN58U8000F 4K UHD LED Crystal Smart TV Vision IA",
+        "enlace": "https://www.falabella.com.co/falabella-co/product/151669882/televisor-samsung-58-pulgadas-un58u8000f-4k-uhd-led-crystal-smart-tv-vision-ia"
       },
       "lg": {
         "tienda": "Falabella",
